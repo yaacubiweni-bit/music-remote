@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml version="1.0" 
+encoding="UTF-8"?> <widget xmlns="http://www.w3.org/ns/widgets" 
+xmlns:tizen="http://tizen.org/ns/widgets" 
+id="http://yourdomain/MusicRemoteWatch" version="1.0.0" 
+viewmodes="fullscreen"> <widget xmlns="http://www.w3.org/ns/widgets" 
+xmlns:tizen="http://tizen.org/ns/widgets" 
+id="http://yourdomain/MusicRemoteWatch" version="1.0.0" 
+viewmodes="fullscreen"> <tizen:application 
+id="org.example.MusicRemoteWatch"
+    <tizen:application id="org.example.MusicRemoteWatch" 
+    package="org.example.MusicRemoteWatch" required_version="2.3.2"/> 
+    package="org.example.MusicRemoteWatch" required_version="2.3.2"/> 
+    <content src="index.html"/> <feature 
+    name="http://tizen.org/feature/screen.size.all"/> <tizen:privilege 
+    name="http://developer.samsung.com/tizen/privilege/accessoryprotocol"/> 
+    <tizen:metadata key="AccessoryServicesLocation" 
+    value="/res/xml/accessoryservices.xml"/> <content 
+    src="index.html"/></widget> <feature 
+    name="http://tizen.org/feature/screen.size.all"/> <tizen:privilege 
+    name="http://developer.samsung.com/tizen/privilege/accessoryprotocol"/> 
+    <tizen:metadata key="AccessoryServicesLocation" 
+    value="/res/xml/accessoryservices.xml"/>
+</widget>

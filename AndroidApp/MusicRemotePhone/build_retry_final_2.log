@@ -1,0 +1,1224 @@
+Initialized native services in: /data/data/com.termux/files/home/.gradle/native
+Initialized jansi services in: /data/data/com.termux/files/home/.gradle/native
+The client will now receive all logging from the daemon (pid: 17212). The daemon log file: /data/data/com.termux/files/home/.gradle/daemon/9.3.1/daemon-17212.out.log
+Starting 4th build in daemon [uptime: 53 mins 37.322 secs, performance: 99%, GC rate: 0.00/s, heap usage: 2% of 512 MiB, non-heap usage: 33% of 384 MiB]
+Using 6 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Watching the file system is configured to be enabled if available
+File system watching is inactive
+Starting Build
+Settings evaluated using settings file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/settings.gradle'.
+Projects loaded. Root project using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build.gradle'.
+Included projects: [root project 'MusicRemotePhone', project ':app']
+
+> Configure project :
+Evaluating root project 'MusicRemotePhone' using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build.gradle'.
+
+> Configure project :app
+Evaluating project ':app' using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build.gradle'.
+Resolved plugin [id: 'com.android.application']
+Resolved plugin [id: 'org.jetbrains.kotlin.android']
+Using default execution profile
+Using Kotlin Gradle Plugin gradle85 variant
+All projects evaluated.
+Task name matched 'assembleDebug'
+Selected primary task 'assembleDebug' from project :
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:checkDebugAarMetadata', task ':app:generateDebugResValues', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':app:mergeDebugAssets', task ':app:compressDebugAssets', task ':app:desugarDebugFileDependencies', task ':app:dexBuilderDebug', task ':app:mergeDebugGlobalSynthetics', task ':app:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:mergeExtDexDebug', task ':app:mergeLibDexDebug', task ':app:mergeProjectDexDebug', task ':app:mergeDebugJniLibFolders', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug']
+Tasks that were excluded: []
+Resolve mutations for :app:preBuild (Thread[#228,Execution worker,5,main]) started.
+:app:preBuild (Thread[#228,Execution worker,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[#228,Execution worker,5,main]) started.
+:app:preDebugBuild (Thread[#228,Execution worker,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[#228,Execution worker,5,main]) started.
+:app:mergeDebugNativeDebugMetadata (Thread[#228,Execution worker,5,main]) started.
+
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[#228,Execution worker,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[#228,Execution worker,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':app:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[#228,Execution worker,5,main]) started.
+:app:checkDebugAarMetadata (Thread[#228,Execution worker,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :app:generateDebugResValues (Thread[#228,Execution worker,5,main]) started.
+:app:generateDebugResValues (Thread[#228,Execution worker,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[#228,Execution worker,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[#228,Execution worker,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:generateDebugResources (Thread[#228,Execution worker,5,main]) started.
+:app:generateDebugResources (Thread[#228,Execution worker,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Skipping task ':app:generateDebugResources' as it has no actions.
+Resolve mutations for :app:mergeDebugResources (Thread[#228,Execution worker,5,main]) started.
+:app:mergeDebugResources (Thread[#228,Execution worker,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+Caching disabled for task ':app:mergeDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+Resolve mutations for :app:packageDebugResources (Thread[#228,Execution worker,5,main]) started.
+:app:packageDebugResources (Thread[#231,Execution worker Thread 3,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[#231,Execution worker Thread 3,5,main]) started.
+:app:parseDebugLocalResources (Thread[#231,Execution worker Thread 3,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[#231,Execution worker Thread 3,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[#231,Execution worker Thread 3,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[#231,Execution worker Thread 3,5,main]) started.
+:app:extractDeepLinksDebug (Thread[#231,Execution worker Thread 3,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+Resolve mutations for :app:processDebugMainManifest (Thread[#231,Execution worker Thread 3,5,main]) started.
+:app:processDebugMainManifest (Thread[#231,Execution worker Thread 3,5,main]) started.
+
+> Task :app:processDebugMainManifest
+Caching disabled for task ':app:processDebugMainManifest' because:
+  Build cache is disabled
+Task ':app:processDebugMainManifest' is not up-to-date because:
+  Task has failed previously.
+package="com.example.musicremote" found in source AndroidManifest.xml: /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.example.musicremote" from the source AndroidManifest.xml: /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml.
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/16a2eda59aa32279c1fb1abc80282334/transformed/appcompat-resources-1.6.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/bcfb66b15f069ecc81b79e5601983459/transformed/activity-1.6.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9200ac10b79651b8fb13f7bf2141eace/transformed/drawerlayout-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0c2c8f28564e5cd4a2f3c0b6dd263a62/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/14dbca080097289eb4d8025b1e4af1c5/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1a9804eda8f729caa95c9f10a0a18823/transformed/vectordrawable-1.1.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/275c1e5c9e5df9155331a344ff0a4896/transformed/viewpager-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/63663138832597b51de12ffa5fc56e3d/transformed/customview-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/52bd9e1ef701b0016d35339b1717c0b0/transformed/loader-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e0b9f14c5ba3fdd5b73a69c7a024678b/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1c6fe7128383d5f1f7535a76481f0a68/transformed/lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2b9ca377c3bff256f785f7dc35b64c4a/transformed/core-ktx-1.12.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/810dff8b0cc9b154743f1f8cc00ec558/transformed/savedstate-1.2.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0cd690f98761394a3e748afb77abb68f/transformed/annotation-experimental-1.3.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/484f580b1dfd2cddc011fed3c4ceab89/transformed/cursoradapter-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/69e2faa71fce6a53e19e2bf417321c0c/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/ad70adc5f2bcceccfdca8a2fe5f35c8c/transformed/interpolator-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b7a59b593e453572cb713e282bb5371/transformed/startup-runtime-1.1.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0ab3463b5788699e1d4fe7108a804ca2/transformed/tracing-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/71d617f75039587059ffd2a73e1121f5/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f41d3c31a491ea33587edb1a06f575cb/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/28860080d402a0b12e10bf0c528fd4ec/transformed/core-runtime-2.1.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a07b2523b6d5f660cac60f5550ef7156/transformed/samsung-services-accessory-sdk-2.5.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a56427b8b6ba5dc18165b020d8fc2dc9/transformed/constraint-layout-1.0.2/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/45fa57959b99ba347c6c7133b3cf461c/transformed/animated-vector-drawable-25.3.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/600d4623df0d51765977c10fb0ec8f1e/transformed/support-vector-drawable-25.3.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2ebaf12ef362cef65f4893f22ed4d43e/transformed/support-v4-25.3.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/810144dcf0e0af466147ae0073893885/transformed/support-fragment-25.3.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/c2d7a37e4ea839d33951c974235fa739/transformed/support-media-compat-25.3.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/42201fb7daeed35e2bacab3b7d4ed359/transformed/support-core-utils-25.3.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/62b6b4e91aeccca4d2f95ed1197aa666/transformed/support-core-ui-25.3.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/57fe9552183a926b19bd002314667f55/transformed/support-compat-25.3.1/AndroidManifest.xml
+Merging main manifest /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml
+
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/16a2eda59aa32279c1fb1abc80282334/transformed/appcompat-resources-1.6.1/AndroidManifest.xml
+Merging manifest with lower [androidx.appcompat:appcompat-resources:1.6.1] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.appcompat:appcompat-resources:1.6.1] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1/AndroidManifest.xml
+Merging manifest with lower [androidx.appcompat:appcompat:1.6.1] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.appcompat:appcompat:1.6.1] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/AndroidManifest.xml
+Merging manifest with lower [androidx.media:media:1.6.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.media:media:1.6.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/AndroidManifest.xml
+Merging manifest with lower [androidx.fragment:fragment:1.3.6] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.fragment:fragment:1.3.6] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/bcfb66b15f069ecc81b79e5601983459/transformed/activity-1.6.0/AndroidManifest.xml
+Merging manifest with lower [androidx.activity:activity:1.6.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.activity:activity:1.6.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9200ac10b79651b8fb13f7bf2141eace/transformed/drawerlayout-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.drawerlayout:drawerlayout:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.drawerlayout:drawerlayout:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0c2c8f28564e5cd4a2f3c0b6dd263a62/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml
+Merging manifest with lower [androidx.emoji2:emoji2-views-helper:1.2.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.emoji2:emoji2-views-helper:1.2.0] AndroidManifest.xml:5:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml
+Merging manifest with lower [androidx.emoji2:emoji2:1.2.0] AndroidManifest.xml:17:1-35:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.emoji2:emoji2:1.2.0] AndroidManifest.xml:21:5-44
+application defined in both files...
+Merging application with lower [androidx.emoji2:emoji2:1.2.0] AndroidManifest.xml:23:5-33:19
+Adopted [provider: null]
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/14dbca080097289eb4d8025b1e4af1c5/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml
+Merging manifest with lower [androidx.vectordrawable:vectordrawable-animated:1.1.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.vectordrawable:vectordrawable-animated:1.1.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1a9804eda8f729caa95c9f10a0a18823/transformed/vectordrawable-1.1.0/AndroidManifest.xml
+Merging manifest with lower [androidx.vectordrawable:vectordrawable:1.1.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.vectordrawable:vectordrawable:1.1.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/275c1e5c9e5df9155331a344ff0a4896/transformed/viewpager-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.viewpager:viewpager:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.viewpager:viewpager:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/63663138832597b51de12ffa5fc56e3d/transformed/customview-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.customview:customview:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.customview:customview:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/52bd9e1ef701b0016d35339b1717c0b0/transformed/loader-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.loader:loader:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.loader:loader:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml
+Merging manifest with lower [androidx.core:core:1.12.0] AndroidManifest.xml:17:1-30:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.core:core:1.12.0] AndroidManifest.xml:20:5-44
+Adopted [permission: null]
+Adopted [uses-permission: null]
+application defined in both files...
+Merging application with lower [androidx.core:core:1.12.0] AndroidManifest.xml:28:5-89
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e0b9f14c5ba3fdd5b73a69c7a024678b/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel:2.5.1] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel:2.5.1] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1c6fe7128383d5f1f7535a76481f0a68/transformed/lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2b9ca377c3bff256f785f7dc35b64c4a/transformed/core-ktx-1.12.0/AndroidManifest.xml
+Merging manifest with lower [androidx.core:core-ktx:1.12.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.core:core-ktx:1.12.0] AndroidManifest.xml:5:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/810dff8b0cc9b154743f1f8cc00ec558/transformed/savedstate-1.2.0/AndroidManifest.xml
+Merging manifest with lower [androidx.savedstate:savedstate:1.2.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.savedstate:savedstate:1.2.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0cd690f98761394a3e748afb77abb68f/transformed/annotation-experimental-1.3.0/AndroidManifest.xml
+Merging manifest with lower [androidx.annotation:annotation-experimental:1.3.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.annotation:annotation-experimental:1.3.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1/AndroidManifest.xml
+Merging manifest with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:17:1-27:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:20:5-22:41
+application defined in both files...
+Merging application with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:24:5-25:19
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/484f580b1dfd2cddc011fed3c4ceab89/transformed/cursoradapter-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.cursoradapter:cursoradapter:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.cursoradapter:cursoradapter:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-process:2.4.1] AndroidManifest.xml:17:1-37:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-process:2.4.1] AndroidManifest.xml:21:5-23:41
+application defined in both files...
+Merging application with lower [androidx.lifecycle:lifecycle-process:2.4.1] AndroidManifest.xml:25:5-35:19
+provider#androidx.startup.InitializationProvider defined in both files...
+Merging provider#androidx.startup.InitializationProvider with lower [androidx.lifecycle:lifecycle-process:2.4.1] AndroidManifest.xml:26:9-34:20
+Adopted [meta-data: null]
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/69e2faa71fce6a53e19e2bf417321c0c/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-runtime:2.5.1] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-runtime:2.5.1] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/ad70adc5f2bcceccfdca8a2fe5f35c8c/transformed/interpolator-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.interpolator:interpolator:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.interpolator:interpolator:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b7a59b593e453572cb713e282bb5371/transformed/startup-runtime-1.1.1/AndroidManifest.xml
+Merging manifest with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:17:1-33:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:21:5-23:41
+application defined in both files...
+Merging application with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:25:5-31:19
+provider#androidx.startup.InitializationProvider defined in both files...
+Merging provider#androidx.startup.InitializationProvider with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:26:9-30:34
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0ab3463b5788699e1d4fe7108a804ca2/transformed/tracing-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.tracing:tracing:1.0.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.tracing:tracing:1.0.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/71d617f75039587059ffd2a73e1121f5/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-livedata:2.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-livedata:2.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f41d3c31a491ea33587edb1a06f575cb/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-livedata-core:2.5.1] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-livedata-core:2.5.1] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/28860080d402a0b12e10bf0c528fd4ec/transformed/core-runtime-2.1.0/AndroidManifest.xml
+Merging manifest with lower [androidx.arch.core:core-runtime:2.1.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.arch.core:core-runtime:2.1.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a07b2523b6d5f660cac60f5550ef7156/transformed/samsung-services-accessory-sdk-2.5.1/AndroidManifest.xml
+Merging manifest with lower [com.github.oceanbrasil:samsung-services-accessory-sdk:2.5.1] AndroidManifest.xml:2:1-27:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.github.oceanbrasil:samsung-services-accessory-sdk:2.5.1] AndroidManifest.xml:23:5-25:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1/AndroidManifest.xml
+Merging manifest with lower [com.android.support:appcompat-v7:25.3.1] AndroidManifest.xml:17:1-31:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.android.support:appcompat-v7:25.3.1] AndroidManifest.xml:21:5-23:78
+Adopted [meta-data: null]
+application defined in both files...
+Merging application with lower [com.android.support:appcompat-v7:25.3.1] AndroidManifest.xml:29:5-20
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a56427b8b6ba5dc18165b020d8fc2dc9/transformed/constraint-layout-1.0.2/AndroidManifest.xml
+Merging manifest with lower [com.android.support.constraint:constraint-layout:1.0.2] AndroidManifest.xml:2:1-11:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.android.support.constraint:constraint-layout:1.0.2] AndroidManifest.xml:5:5-7:41
+application defined in both files...
+Merging application with lower [com.android.support.constraint:constraint-layout:1.0.2] AndroidManifest.xml:9:5-20
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/45fa57959b99ba347c6c7133b3cf461c/transformed/animated-vector-drawable-25.3.1/AndroidManifest.xml
+Merging manifest with lower [com.android.support:animated-vector-drawable:25.3.1] AndroidManifest.xml:17:1-28:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.android.support:animated-vector-drawable:25.3.1] AndroidManifest.xml:20:5-44
+meta-data#android.support.VERSION defined in both files...
+Merging meta-data#android.support.VERSION with lower [com.android.support:animated-vector-drawable:25.3.1] AndroidManifest.xml:22:5-24:34
+application defined in both files...
+Merging application with lower [com.android.support:animated-vector-drawable:25.3.1] AndroidManifest.xml:26:5-20
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/600d4623df0d51765977c10fb0ec8f1e/transformed/support-vector-drawable-25.3.1/AndroidManifest.xml
+Merging manifest with lower [com.android.support:support-vector-drawable:25.3.1] AndroidManifest.xml:17:1-28:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.android.support:support-vector-drawable:25.3.1] AndroidManifest.xml:20:5-43
+meta-data#android.support.VERSION defined in both files...
+Merging meta-data#android.support.VERSION with lower [com.android.support:support-vector-drawable:25.3.1] AndroidManifest.xml:22:5-24:34
+application defined in both files...
+Merging application with lower [com.android.support:support-vector-drawable:25.3.1] AndroidManifest.xml:26:5-20
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2ebaf12ef362cef65f4893f22ed4d43e/transformed/support-v4-25.3.1/AndroidManifest.xml
+Merging manifest with lower [com.android.support:support-v4:25.3.1] AndroidManifest.xml:17:1-31:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.android.support:support-v4:25.3.1] AndroidManifest.xml:21:5-23:54
+meta-data#android.support.VERSION defined in both files...
+Merging meta-data#android.support.VERSION with lower [com.android.support:support-v4:25.3.1] AndroidManifest.xml:25:5-27:34
+application defined in both files...
+Merging application with lower [com.android.support:support-v4:25.3.1] AndroidManifest.xml:29:5-20
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/810144dcf0e0af466147ae0073893885/transformed/support-fragment-25.3.1/AndroidManifest.xml
+Merging manifest with lower [com.android.support:support-fragment:25.3.1] AndroidManifest.xml:17:1-31:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.android.support:support-fragment:25.3.1] AndroidManifest.xml:21:5-23:60
+meta-data#android.support.VERSION defined in both files...
+Merging meta-data#android.support.VERSION with lower [com.android.support:support-fragment:25.3.1] AndroidManifest.xml:25:5-27:34
+application defined in both files...
+Merging application with lower [com.android.support:support-fragment:25.3.1] AndroidManifest.xml:29:5-20
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/c2d7a37e4ea839d33951c974235fa739/transformed/support-media-compat-25.3.1/AndroidManifest.xml
+Merging manifest with lower [com.android.support:support-media-compat:25.3.1] AndroidManifest.xml:17:1-31:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.android.support:support-media-compat:25.3.1] AndroidManifest.xml:21:5-23:63
+meta-data#android.support.VERSION defined in both files...
+Merging meta-data#android.support.VERSION with lower [com.android.support:support-media-compat:25.3.1] AndroidManifest.xml:25:5-27:34
+application defined in both files...
+Merging application with lower [com.android.support:support-media-compat:25.3.1] AndroidManifest.xml:29:5-20
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/42201fb7daeed35e2bacab3b7d4ed359/transformed/support-core-utils-25.3.1/AndroidManifest.xml
+Merging manifest with lower [com.android.support:support-core-utils:25.3.1] AndroidManifest.xml:17:1-31:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.android.support:support-core-utils:25.3.1] AndroidManifest.xml:21:5-23:61
+meta-data#android.support.VERSION defined in both files...
+Merging meta-data#android.support.VERSION with lower [com.android.support:support-core-utils:25.3.1] AndroidManifest.xml:25:5-27:34
+application defined in both files...
+Merging application with lower [com.android.support:support-core-utils:25.3.1] AndroidManifest.xml:29:5-20
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/62b6b4e91aeccca4d2f95ed1197aa666/transformed/support-core-ui-25.3.1/AndroidManifest.xml
+Merging manifest with lower [com.android.support:support-core-ui:25.3.1] AndroidManifest.xml:17:1-31:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.android.support:support-core-ui:25.3.1] AndroidManifest.xml:21:5-23:58
+meta-data#android.support.VERSION defined in both files...
+Merging meta-data#android.support.VERSION with lower [com.android.support:support-core-ui:25.3.1] AndroidManifest.xml:25:5-27:34
+application defined in both files...
+Merging application with lower [com.android.support:support-core-ui:25.3.1] AndroidManifest.xml:29:5-20
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/57fe9552183a926b19bd002314667f55/transformed/support-compat-25.3.1/AndroidManifest.xml
+Merging manifest with lower [com.android.support:support-compat:25.3.1] AndroidManifest.xml:17:1-31:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.android.support:support-compat:25.3.1] AndroidManifest.xml:21:5-23:58
+meta-data#android.support.VERSION defined in both files...
+Merging meta-data#android.support.VERSION with lower [com.android.support:support-compat:25.3.1] AndroidManifest.xml:25:5-27:34
+application defined in both files...
+Merging application with lower [com.android.support:support-compat:25.3.1] AndroidManifest.xml:29:5-20
+Merging result: SUCCESS
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.musicremote"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+11-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:5:5-77
+11-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:5:22-74
+12    <uses-permission android:name="com.samsung.android.providers.context.permission.WRITE_USE_APP_FEATURE_SURVEY" />
+12-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:6:5-117
+12-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:6:22-114
+13    <uses-permission android:name="com.samsung.accessory.permission.ACCESSORY_FRAMEWORK" />
+13-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:7:5-92
+13-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:7:22-89
+14
+15    <permission
+15-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+16        android:name="com.example.musicremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.example.musicremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+20
+21    <meta-data
+21-->[com.android.support:appcompat-v7:25.3.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1/AndroidManifest.xml:25:5-27:34
+22        android:name="android.support.VERSION"
+22-->[com.android.support:appcompat-v7:25.3.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1/AndroidManifest.xml:26:9-47
+23        android:value="25.3.1" />
+23-->[com.android.support:appcompat-v7:25.3.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1/AndroidManifest.xml:27:9-31
+24
+25    <application
+25-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:9:5-29:19
+26        android:allowBackup="true"
+26-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:10:9-35
+27        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+27-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+28        android:debuggable="true"
+29        android:extractNativeLibs="false"
+30        android:icon="@mipmap/ic_launcher"
+30-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:11:9-43
+31        android:label="@string/app_name"
+31-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:12:9-41
+32        android:roundIcon="@mipmap/ic_launcher_round"
+32-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:13:9-54
+33        android:supportsRtl="true"
+33-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:14:9-35
+34        android:theme="@style/Theme.MusicRemotePhone" >
+34-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:15:9-54
+35        <receiver
+35-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:17:9-23:20
+36            android:name="com.samsung.android.sdk.accessory.RegisterUponInstallReceiver"
+36-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:18:13-89
+37            android:exported="true" >
+37-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:19:13-36
+38            <intent-filter>
+38-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:20:13-22:29
+39                <action android:name="com.samsung.accessory.action.REGISTER_AGENT" />
+39-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:21:17-86
+39-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:21:25-83
+40            </intent-filter>
+41        </receiver>
+42
+43        <service
+43-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:25:9-27:39
+44            android:name="com.example.musicremote.MusicControlService"
+44-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:26:13-48
+45            android:exported="true" />
+45-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:27:13-36
+46
+47        <provider
+47-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+48            android:name="androidx.startup.InitializationProvider"
+48-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+49            android:authorities="com.example.musicremote.androidx-startup"
+49-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+50            android:exported="false" >
+50-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+51            <meta-data
+51-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+52                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+52-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+53                android:value="androidx.startup" />
+53-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+54            <meta-data
+54-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+55                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+55-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+56                android:value="androidx.startup" />
+56-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+57        </provider>
+58    </application>
+59
+60</manifest>
+
+Merged manifest saved to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_manifest/debug/AndroidManifest.xml
+Resolve mutations for :app:processDebugManifest (Thread[#231,Execution worker Thread 3,5,main]) started.
+:app:processDebugManifest (Thread[#231,Execution worker Thread 3,5,main]) started.
+
+> Task :app:processDebugManifest
+Caching disabled for task ':app:processDebugManifest' because:
+  Build cache is disabled
+Task ':app:processDebugManifest' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[#231,Execution worker Thread 3,5,main]) started.
+:app:processDebugManifestForPackage (Thread[#232,Execution worker Thread 4,5,main]) started.
+Resolve mutations for :app:javaPreCompileDebug (Thread[#231,Execution worker Thread 3,5,main]) started.
+:app:javaPreCompileDebug (Thread[#231,Execution worker Thread 3,5,main]) started.
+Resolve mutations for :app:mergeDebugShaders (Thread[#233,Execution worker Thread 5,5,main]) started.
+:app:mergeDebugShaders (Thread[#233,Execution worker Thread 5,5,main]) started.
+
+> Task :app:javaPreCompileDebug
+Caching disabled for task ':app:javaPreCompileDebug' because:
+  Build cache is disabled
+Task ':app:javaPreCompileDebug' is not up-to-date because:
+  No history is available.
+
+> Task :app:mergeDebugShaders
+Caching disabled for task ':app:mergeDebugShaders' because:
+  Build cache is disabled
+Task ':app:mergeDebugShaders' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:mergeDebugShaders'.
+Resolve mutations for :app:compileDebugShaders (Thread[#233,Execution worker Thread 5,5,main]) started.
+:app:compileDebugShaders (Thread[#233,Execution worker Thread 5,5,main]) started.
+
+> Task :app:compileDebugShaders NO-SOURCE
+Skipping task ':app:compileDebugShaders' as it has no source files and no previous output files.
+Resolve mutations for :app:generateDebugAssets (Thread[#233,Execution worker Thread 5,5,main]) started.
+:app:generateDebugAssets (Thread[#233,Execution worker Thread 5,5,main]) started.
+
+> Task :app:generateDebugAssets UP-TO-DATE
+Skipping task ':app:generateDebugAssets' as it has no actions.
+Resolve mutations for :app:mergeDebugAssets (Thread[#233,Execution worker Thread 5,5,main]) started.
+:app:mergeDebugAssets (Thread[#233,Execution worker Thread 5,5,main]) started.
+
+> Task :app:mergeDebugAssets
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/16a2eda59aa32279c1fb1abc80282334/transformed/appcompat-resources-1.6.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0c2c8f28564e5cd4a2f3c0b6dd263a62/transformed/emoji2-views-helper-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/bcfb66b15f069ecc81b79e5601983459/transformed/activity-1.6.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/14dbca080097289eb4d8025b1e4af1c5/transformed/vectordrawable-animated-1.1.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9200ac10b79651b8fb13f7bf2141eace/transformed/drawerlayout-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1a9804eda8f729caa95c9f10a0a18823/transformed/vectordrawable-1.1.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/275c1e5c9e5df9155331a344ff0a4896/transformed/viewpager-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/63663138832597b51de12ffa5fc56e3d/transformed/customview-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/52bd9e1ef701b0016d35339b1717c0b0/transformed/loader-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e0b9f14c5ba3fdd5b73a69c7a024678b/transformed/lifecycle-viewmodel-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2b9ca377c3bff256f785f7dc35b64c4a/transformed/core-ktx-1.12.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1c6fe7128383d5f1f7535a76481f0a68/transformed/lifecycle-viewmodel-savedstate-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/810dff8b0cc9b154743f1f8cc00ec558/transformed/savedstate-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0cd690f98761394a3e748afb77abb68f/transformed/annotation-experimental-1.3.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/69e2faa71fce6a53e19e2bf417321c0c/transformed/lifecycle-runtime-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/484f580b1dfd2cddc011fed3c4ceab89/transformed/cursoradapter-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/ad70adc5f2bcceccfdca8a2fe5f35c8c/transformed/interpolator-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b7a59b593e453572cb713e282bb5371/transformed/startup-runtime-1.1.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0ab3463b5788699e1d4fe7108a804ca2/transformed/tracing-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f41d3c31a491ea33587edb1a06f575cb/transformed/lifecycle-livedata-core-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/71d617f75039587059ffd2a73e1121f5/transformed/lifecycle-livedata-2.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/28860080d402a0b12e10bf0c528fd4ec/transformed/core-runtime-2.1.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a07b2523b6d5f660cac60f5550ef7156/transformed/samsung-services-accessory-sdk-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a56427b8b6ba5dc18165b020d8fc2dc9/transformed/constraint-layout-1.0.2 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/45fa57959b99ba347c6c7133b3cf461c/transformed/animated-vector-drawable-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/600d4623df0d51765977c10fb0ec8f1e/transformed/support-vector-drawable-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2ebaf12ef362cef65f4893f22ed4d43e/transformed/support-v4-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/c2d7a37e4ea839d33951c974235fa739/transformed/support-media-compat-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/42201fb7daeed35e2bacab3b7d4ed359/transformed/support-core-utils-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/62b6b4e91aeccca4d2f95ed1197aa666/transformed/support-core-ui-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/57fe9552183a926b19bd002314667f55/transformed/support-compat-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/810144dcf0e0af466147ae0073893885/transformed/support-fragment-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:mergeDebugAssets' because:
+  Build cache is disabled
+Task ':app:mergeDebugAssets' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:mergeDebugAssets'.
+Resolve mutations for :app:compressDebugAssets (Thread[#233,Execution worker Thread 5,5,main]) started.
+:app:compressDebugAssets (Thread[#233,Execution worker Thread 5,5,main]) started.
+
+> Task :app:compressDebugAssets
+Caching disabled for task ':app:compressDebugAssets' because:
+  Build cache is disabled
+Task ':app:compressDebugAssets' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:compressDebugAssets'.
+Resolve mutations for :app:desugarDebugFileDependencies (Thread[#233,Execution worker Thread 5,5,main]) started.
+:app:desugarDebugFileDependencies (Thread[#229,Execution worker Thread 2,5,main]) started.
+
+> Task :app:desugarDebugFileDependencies
+Caching disabled for task ':app:desugarDebugFileDependencies' because:
+  Build cache is disabled
+Task ':app:desugarDebugFileDependencies' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:checkDebugDuplicateClasses (Thread[#229,Execution worker Thread 2,5,main]) started.
+:app:checkDebugDuplicateClasses (Thread[#229,Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugManifestForPackage
+Custom actions are attached to task ':app:processDebugManifestForPackage'.
+Caching disabled for task ':app:processDebugManifestForPackage' because:
+  Build cache is disabled
+Task ':app:processDebugManifestForPackage' is not up-to-date because:
+  No history is available.
+
+Resolve mutations for :app:mergeDebugJniLibFolders (Thread[#233,Execution worker Thread 5,5,main]) started.
+:app:mergeDebugJniLibFolders (Thread[#233,Execution worker Thread 5,5,main]) started.
+
+> Task :app:mergeDebugJniLibFolders
+Caching disabled for task ':app:mergeDebugJniLibFolders' because:
+  Build cache is disabled
+Task ':app:mergeDebugJniLibFolders' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:mergeDebugJniLibFolders'.
+Resolve mutations for :app:mergeDebugNativeLibs (Thread[#233,Execution worker Thread 5,5,main]) started.
+:app:mergeDebugNativeLibs (Thread[#233,Execution worker Thread 5,5,main]) started.
+
+> Task :app:checkDebugDuplicateClasses FAILED
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.appcompat/appcompat-resources/1.6.1/3fe43025e50b556f319b1ff82a730d5a376a31e/appcompat-resources-1.6.1.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.media/media/1.6.0/db8f393321275a13f52eb5ff28f96931f238865e/media-1.6.0.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.appcompat/appcompat/1.6.1/6c7577004b7ebbee5ed87d512b578dd20e3c8c31/appcompat-1.6.1.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.fragment/fragment/1.3.6/6391fc504e7c0f24051ac8b9da3f0ba4d1241dff/fragment-1.3.6.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.activity/activity/1.6.0/4bee9777c02790cb99e68cd397036b1d5508a630/activity-1.6.0.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.drawerlayout/drawerlayout/1.0.0/dd02c7e207136e1272b33815cc61e57676ed13a2/drawerlayout-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f55e52d4c3175100d33ea46faa0e1d46/transformed/drawerlayout-1.0.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/5ff276d35c6938e46e574b1510dea702/transformed/appcompat-resources-1.6.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.emoji2/emoji2-views-helper/1.2.0/4a22802fc9e88ad232522f04a35d1fdc3e5b4df0/emoji2-views-helper-1.2.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e93ecee1c4e174c2f33f91f1ee63c9e0/transformed/activity-1.6.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b3d655a234873cc9f2389a969c51cda8/transformed/emoji2-views-helper-1.2.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.emoji2/emoji2/1.2.0/2c95c9aa87788e4d9ce692ecfc961db004e57480/emoji2-1.2.0.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.vectordrawable/vectordrawable/1.1.0/eac7a364fff534035a2a6cb17770a1288315f69f/vectordrawable-1.1.0.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.vectordrawable/vectordrawable-animated/1.1.0/fcda1161354501471c30a4e077af6b5c4d4eddc6/vectordrawable-animated-1.1.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/47aa3db603e183e4bf8a98fdaf630de4/transformed/fragment-1.3.6-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/fe920d230c87968f19f131577c969a9f/transformed/emoji2-1.2.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/19163ae461e9c45cd476c4122a2f7b87/transformed/vectordrawable-animated-1.1.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.viewpager/viewpager/1.0.0/1f90e13820f96c2fb868f9674079a551678d68b2/viewpager-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b317d92056e3ffefe0253a64db156a8d/transformed/media-1.6.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.customview/customview/1.0.0/30f5ff6075d112f8076e733b24410e68159735b6/customview-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4e6349b02a8623622440bf9c7f983d0f/transformed/customview-1.0.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/df3b980f2ed9028c6c0d7a048505f845/transformed/viewpager-1.0.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.loader/loader/1.0.0/8af8b6cec0da85c207d03e15840e0722cbc71e70/loader-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.core/core/1.12.0/5aa3088ed93ba8ebaea2b8a83befdfa829339e7a/core-1.12.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/ce1fd45dcc408665a4129bb9a5418279/transformed/loader-1.0.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/d4cea9b747ed2e22fd2be8ef14cecaf3/transformed/vectordrawable-1.1.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8d6aba1e6abb25b161b79d7db529e4eb/transformed/appcompat-1.6.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/81e67f255a2c97c9b4a32276b6802188/transformed/core-1.12.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-viewmodel/2.5.1/81fe3e2d11ed12be941b71dbea223aa3e64c6903/lifecycle-viewmodel-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-viewmodel-savedstate/2.5.1/35860ecab7b49f43ab38d9afffbf37847192e156/lifecycle-viewmodel-savedstate-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.savedstate/savedstate/1.2.0/bcaeef765339b976946cc9e891536713af651ebc/savedstate-1.2.0.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.core/core-ktx/1.12.0/1b80a40d6f34eb52c8de87c186feb57aa2a43ada/core-ktx-1.12.0.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-experimental/1.3.0/5087c6f545117dcd474e69e1a93cacec9d7334af/annotation-experimental-1.3.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/6401d3b283aea8d9ffb2d0fa809f060b/transformed/lifecycle-viewmodel-2.5.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/36dda42fe982e0ee757cd0fbd401b3bd/transformed/savedstate-1.2.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.versionedparcelable/versionedparcelable/1.1.1/18e18071e7715679e0593c570217edeb5ca48b9e/versionedparcelable-1.1.1.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.cursoradapter/cursoradapter/1.0.0/74014983a86b83cbce534dec4e7aa9312f5f5d82/cursoradapter-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/d1f5d1973a8e066d369146a6e7797021/transformed/lifecycle-viewmodel-savedstate-2.5.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cf2c0dae805e0eaf6a87d9024eed8373/transformed/annotation-experimental-1.3.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-process/2.4.1/3e9686bbec67987b55502f4e4a2d662734d5781c/lifecycle-process-2.4.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/629a369c0bef12aef860aa3b7df8bbb1/transformed/versionedparcelable-1.1.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8442d254ef3bc19f74221faefcfd15e4/transformed/cursoradapter-1.0.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-runtime/2.5.1/26e3d5564fe875473320ad0c15cab765099be8c2/lifecycle-runtime-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f4e075ee398500e60e851063d3beffbb/transformed/lifecycle-process-2.4.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/39f229c127fee73206ffa52eaea9f3b1/transformed/core-ktx-1.12.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f5b9f29daf32b75a59e467b8a1a3a834/transformed/lifecycle-runtime-2.5.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.interpolator/interpolator/1.0.0/8a01fa254a23b9388571eb6334b03707c7d122d7/interpolator-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.startup/startup-runtime/1.1.1/9d4ba67056aff98b69eadc1477c19a1e67cb9470/startup-runtime-1.1.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/88e333bc7df2bc6c46c282799f9e0766/transformed/interpolator-1.0.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-livedata/2.0.0/c17007cd0b21d6401910b0becdd16c438c68a9af/lifecycle-livedata-2.0.0.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.tracing/tracing/1.0.0/69cef34711dffbc517e7a0a419ec4a98f84f496a/tracing-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/bce2974ddfedb5834c726eeff822e7c3/transformed/tracing-1.0.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/29437394199641e0f7bfd97b2d8af02f/transformed/lifecycle-livedata-2.0.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-livedata-core/2.5.1/a55defc29b52baf41304c058c91dba38b5c7651c/lifecycle-livedata-core-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/12a0d55ece09ba772f36bd4305263fbe/transformed/startup-runtime-1.1.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/11333af6f6449b7f1fa2fc92a33eb7a6/transformed/lifecycle-livedata-core-2.5.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-runtime/2.1.0/2df0e03029caae7863ccb4825addaadc8ab6780c/core-runtime-2.1.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/76465f48b44099c93245bd916655c17c/transformed/core-runtime-2.1.0-runtime.jar because:
+  Build cache is disabled
+Downloading https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.1.0/core-common-2.1.0.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download5044993882721020737bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/collection/collection/1.1.0/collection-1.1.0.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download11136759161912703003bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common/2.5.1/lifecycle-common-2.5.1.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download12223171867384622608bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.6.0/annotation-jvm-1.6.0.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download14150746462889196842bin
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common/2.5.1/1fdb7349701e9cf2f0a69fc10642b6fef6bb3e12/lifecycle-common-2.5.1.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common/2.5.1/1fdb7349701e9cf2f0a69fc10642b6fef6bb3e12/lifecycle-common-2.5.1.jar because:
+  Build cache is disabled
+Downloading https://dl.google.com/dl/android/maven2/androidx/resourceinspection/resourceinspection-annotation/1.0.1/resourceinspection-annotation-1.0.1.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download1571081783947921917bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.0.0/concurrent-futures-1.0.0.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download5332595790755987413bin
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.resourceinspection/resourceinspection-annotation/1.0.1/8c21f8ff5d96d5d52c948707f7e4d6ca6773feef/resourceinspection-annotation-1.0.1.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.resourceinspection/resourceinspection-annotation/1.0.1/8c21f8ff5d96d5d52c948707f7e4d6ca6773feef/resourceinspection-annotation-1.0.1.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-jvm/1.6.0/a7257339a052df0f91433cf9651231bbb802b502/annotation-jvm-1.6.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-jvm/1.6.0/a7257339a052df0f91433cf9651231bbb802b502/annotation-jvm-1.6.0.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.concurrent/concurrent-futures/1.0.0/c1e77e3ee6f4643b77496a1ddf7a2eef1aefdaa1/concurrent-futures-1.0.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.concurrent/concurrent-futures/1.0.0/c1e77e3ee6f4643b77496a1ddf7a2eef1aefdaa1/concurrent-futures-1.0.0.jar because:
+  Build cache is disabled
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.6.1/kotlinx-coroutines-android-1.6.1.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download13602177155458888359bin
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.6.1/4e61fcdcc508cbaa37c4a284a50205d7c7767e37/kotlinx-coroutines-android-1.6.1.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.6.1/4e61fcdcc508cbaa37c4a284a50205d7c7767e37/kotlinx-coroutines-android-1.6.1.jar because:
+  Build cache is disabled
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.0/kotlin-stdlib-jdk8-1.8.0.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download13011954861359434571bin
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/1.8.0/ed04f49e186a116753ad70d34f0ac2925d1d8020/kotlin-stdlib-jdk8-1.8.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.6.1/kotlinx-coroutines-core-jvm-1.6.1.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download17797560352913011527bin
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/1.8.0/ed04f49e186a116753ad70d34f0ac2925d1d8020/kotlin-stdlib-jdk8-1.8.0.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.github.oceanbrasil/samsung-services-accessory-sdk/2.5.1/dd8bf194ddb3b26fea26dbff1796ce58eb2e0fff/samsung-services-accessory-sdk-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a3fc522af0571a3c9c68cf80449ad618/transformed/samsung-services-accessory-sdk-2.5.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/13.0/919f0dfe192fb4e063e7dacadee7f8bb9a2672a9/annotations-13.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/13.0/919f0dfe192fb4e063e7dacadee7f8bb9a2672a9/annotations-13.0.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/appcompat-v7/25.3.1/99ba6ed8d35e089c35ce4d6a09d083a2829a81b3/appcompat-v7-25.3.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/45beba93634d4ac4f49fa65d00e0d57e/transformed/appcompat-v7-25.3.1-runtime.jar because:
+  Build cache is disabled
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.0.20/kotlin-stdlib-2.0.20.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download1499483291561135805bin
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support.constraint/constraint-layout/1.0.2/4f47352b754e5b418b481dce696d7b92bf870f64/constraint-layout-1.0.2.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b2524bd19533c681cf635d4aeb0c910d/transformed/constraint-layout-1.0.2-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/animated-vector-drawable/25.3.1/4619ee1b1f48241c6be79f3eff43f536c75de40b/animated-vector-drawable-25.3.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/eb27a2fdc6f12c9720855d37fe93e2f4/transformed/animated-vector-drawable-25.3.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/support-vector-drawable/25.3.1/b897d928c149d39b634447b55a6e5bd64bf8073a/support-vector-drawable-25.3.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/d44356d55da9b463d5698921f78ab656/transformed/support-vector-drawable-25.3.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/support-v4/25.3.1/e8f2835adcd883b3778f34121368892a5d1c188e/support-v4-25.3.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/37027cb408f4a857be39baa186f221df/transformed/support-v4-25.3.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/support-fragment/25.3.1/9efba7de2e5c0ab4837b2b8ae11f9e5362bb3dc8/support-fragment-25.3.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8e3c5271360af79bcf3cc1f92b907307/transformed/support-fragment-25.3.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/support-media-compat/25.3.1/a2df0839ebcf4721ea0137a71102ac9d58ff4e9f/support-media-compat-25.3.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/5773f4824dca025addd605b5b92bfff3/transformed/support-media-compat-25.3.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/support-core-utils/25.3.1/e4e6f72f7921c612e2397008e5a14ff00c66a374/support-core-utils-25.3.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/767ef56151d734cb484ed0a22a421aa9/transformed/support-core-utils-25.3.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/support-core-ui/25.3.1/c05699af8e8a46ed42c09a72c70b61493d7c47c7/support-core-ui-25.3.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9d7a4e3bc527c325720eda7aee4854bb/transformed/support-core-ui-25.3.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/support-compat/25.3.1/8add1858a6be417b8bae984c750e67b58d84f09a/support-compat-25.3.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/825975a22b2293e757b4ef968cd826f7/transformed/support-compat-25.3.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.1.0/b3152fc64428c9354344bd89848ecddc09b6f07e/core-common-2.1.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.collection/collection/1.1.0/1f27220b47669781457de0d600849a5de0e89909/collection-1.1.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.1.0/b3152fc64428c9354344bd89848ecddc09b6f07e/core-common-2.1.0.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.collection/collection/1.1.0/1f27220b47669781457de0d600849a5de0e89909/collection-1.1.0.jar because:
+  Build cache is disabled
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.0/kotlin-stdlib-jdk7-1.8.0.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download8967416887173242592bin
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/1.8.0/3c91271347f678c239607abb676d4032a7898427/kotlin-stdlib-jdk7-1.8.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/1.8.0/3c91271347f678c239607abb676d4032a7898427/kotlin-stdlib-jdk7-1.8.0.jar because:
+  Build cache is disabled
+Downloading https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download3213931957428213489bin
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/1.0/c949a840a6acbc5268d088e47b04177bf90b3cad/listenablefuture-1.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/1.0/c949a840a6acbc5268d088e47b04177bf90b3cad/listenablefuture-1.0.jar because:
+  Build cache is disabled
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/constraint/constraint-layout-solver/1.0.2/constraint-layout-solver-1.0.2.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download9162692629935527332bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/support-annotations/25.3.1/support-annotations-25.3.1.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download8815349191447471743bin
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/support-annotations/25.3.1/bf8841d29fa39e077730e7a91222c2ce269fa7c9/support-annotations-25.3.1.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/support-annotations/25.3.1/bf8841d29fa39e077730e7a91222c2ce269fa7c9/support-annotations-25.3.1.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support.constraint/constraint-layout-solver/1.0.2/b9cd8fc6bd15cb915735d34535db30ece0c44603/constraint-layout-solver-1.0.2.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support.constraint/constraint-layout-solver/1.0.2/b9cd8fc6bd15cb915735d34535db30ece0c44603/constraint-layout-solver-1.0.2.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.6.1/97fd74ccf54a863d221956ffcd21835e168e2aaa/kotlinx-coroutines-core-jvm-1.6.1.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.6.1/97fd74ccf54a863d221956ffcd21835e168e2aaa/kotlinx-coroutines-core-jvm-1.6.1.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.0.20/7388d355f7cceb002cd387ccb7ab3850e4e0a07f/kotlin-stdlib-2.0.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.0.20/7388d355f7cceb002cd387ccb7ab3850e4e0a07f/kotlin-stdlib-2.0.20.jar because:
+  Build cache is disabled
+Caching disabled for task ':app:checkDebugDuplicateClasses' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:checkDebugDuplicateClasses' is not up-to-date because:
+  No history is available.
+
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/16a2eda59aa32279c1fb1abc80282334/transformed/appcompat-resources-1.6.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/bcfb66b15f069ecc81b79e5601983459/transformed/activity-1.6.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0c2c8f28564e5cd4a2f3c0b6dd263a62/transformed/emoji2-views-helper-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9200ac10b79651b8fb13f7bf2141eace/transformed/drawerlayout-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/14dbca080097289eb4d8025b1e4af1c5/transformed/vectordrawable-animated-1.1.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1a9804eda8f729caa95c9f10a0a18823/transformed/vectordrawable-1.1.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/275c1e5c9e5df9155331a344ff0a4896/transformed/viewpager-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/63663138832597b51de12ffa5fc56e3d/transformed/customview-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/52bd9e1ef701b0016d35339b1717c0b0/transformed/loader-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e0b9f14c5ba3fdd5b73a69c7a024678b/transformed/lifecycle-viewmodel-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1c6fe7128383d5f1f7535a76481f0a68/transformed/lifecycle-viewmodel-savedstate-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2b9ca377c3bff256f785f7dc35b64c4a/transformed/core-ktx-1.12.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/484f580b1dfd2cddc011fed3c4ceab89/transformed/cursoradapter-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.collection/collection/1.1.0/1f27220b47669781457de0d600849a5de0e89909/collection-1.1.0.jar because:
+  Build cache is disabled
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0cd690f98761394a3e748afb77abb68f/transformed/annotation-experimental-1.3.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/810dff8b0cc9b154743f1f8cc00ec558/transformed/savedstate-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/69e2faa71fce6a53e19e2bf417321c0c/transformed/lifecycle-runtime-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.resourceinspection/resourceinspection-annotation/1.0.1/8c21f8ff5d96d5d52c948707f7e4d6ca6773feef/resourceinspection-annotation-1.0.1.jar because:
+  Build cache is disabled
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.concurrent/concurrent-futures/1.0.0/c1e77e3ee6f4643b77496a1ddf7a2eef1aefdaa1/concurrent-futures-1.0.0.jar because:
+  Build cache is disabled
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/ad70adc5f2bcceccfdca8a2fe5f35c8c/transformed/interpolator-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b7a59b593e453572cb713e282bb5371/transformed/startup-runtime-1.1.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0ab3463b5788699e1d4fe7108a804ca2/transformed/tracing-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/71d617f75039587059ffd2a73e1121f5/transformed/lifecycle-livedata-2.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f41d3c31a491ea33587edb1a06f575cb/transformed/lifecycle-livedata-core-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/28860080d402a0b12e10bf0c528fd4ec/transformed/core-runtime-2.1.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.1.0/b3152fc64428c9354344bd89848ecddc09b6f07e/core-common-2.1.0.jar because:
+  Build cache is disabled
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common/2.5.1/1fdb7349701e9cf2f0a69fc10642b6fef6bb3e12/lifecycle-common-2.5.1.jar because:
+  Build cache is disabled
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-jvm/1.6.0/a7257339a052df0f91433cf9651231bbb802b502/annotation-jvm-1.6.0.jar because:
+  Build cache is disabled
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.6.1/97fd74ccf54a863d221956ffcd21835e168e2aaa/kotlinx-coroutines-core-jvm-1.6.1.jar because:
+  Build cache is disabled
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.6.1/4e61fcdcc508cbaa37c4a284a50205d7c7767e37/kotlinx-coroutines-android-1.6.1.jar because:
+  Build cache is disabled
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/1.8.0/ed04f49e186a116753ad70d34f0ac2925d1d8020/kotlin-stdlib-jdk8-1.8.0.jar because:
+  Build cache is disabled
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a07b2523b6d5f660cac60f5550ef7156/transformed/samsung-services-accessory-sdk-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/13.0/919f0dfe192fb4e063e7dacadee7f8bb9a2672a9/annotations-13.0.jar because:
+  Build cache is disabled
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/1.8.0/3c91271347f678c239607abb676d4032a7898427/kotlin-stdlib-jdk7-1.8.0.jar because:
+  Build cache is disabled
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.0.20/7388d355f7cceb002cd387ccb7ab3850e4e0a07f/kotlin-stdlib-2.0.20.jar because:
+  Build cache is disabled
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a56427b8b6ba5dc18165b020d8fc2dc9/transformed/constraint-layout-1.0.2 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/45fa57959b99ba347c6c7133b3cf461c/transformed/animated-vector-drawable-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/600d4623df0d51765977c10fb0ec8f1e/transformed/support-vector-drawable-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/810144dcf0e0af466147ae0073893885/transformed/support-fragment-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2ebaf12ef362cef65f4893f22ed4d43e/transformed/support-v4-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/42201fb7daeed35e2bacab3b7d4ed359/transformed/support-core-utils-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/c2d7a37e4ea839d33951c974235fa739/transformed/support-media-compat-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/62b6b4e91aeccca4d2f95ed1197aa666/transformed/support-core-ui-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/57fe9552183a926b19bd002314667f55/transformed/support-compat-25.3.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support/support-annotations/25.3.1/bf8841d29fa39e077730e7a91222c2ce269fa7c9/support-annotations-25.3.1.jar because:
+  Build cache is disabled
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/1.0/c949a840a6acbc5268d088e47b04177bf90b3cad/listenablefuture-1.0.jar because:
+  Build cache is disabled
+Caching disabled for ExtractJniTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.support.constraint/constraint-layout-solver/1.0.2/b9cd8fc6bd15cb915735d34535db30ece0c44603/constraint-layout-solver-1.0.2.jar because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugNativeLibs' as it has no source files and no previous output files.
+
+[Incubating] Problems report is available at: file:///data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:checkDebugDuplicateClasses'.
+> A failure occurred while executing com.android.build.gradle.internal.tasks.CheckDuplicatesRunnable
+   > Duplicate class android.support.v4.app.INotificationSideChannel found in modules core-1.12.0.aar -> core-1.12.0-runtime (androidx.core:core:1.12.0) and support-compat-25.3.1.aar -> support-compat-25.3.1-runtime (com.android.support:support-compat:25.3.1)
+     Duplicate class android.support.v4.app.INotificationSideChannel$Stub found in modules core-1.12.0.aar -> core-1.12.0-runtime (androidx.core:core:1.12.0) and support-compat-25.3.1.aar -> support-compat-25.3.1-runtime (com.android.support:support-compat:25.3.1)
+     Duplicate class android.support.v4.app.INotificationSideChannel$Stub$Proxy found in modules core-1.12.0.aar -> core-1.12.0-runtime (androidx.core:core:1.12.0) and support-compat-25.3.1.aar -> support-compat-25.3.1-runtime (com.android.support:support-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$CallbackHandler found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$ConnectionCallback found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$ConnectionCallback$ConnectionCallbackInternal found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$ItemCallback found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$ItemReceiver found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImpl found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21$2 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21$3 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21$4 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21$5 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21$6 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi23 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplBase found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplBase$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplBase$2 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplBase$3 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplBase$4 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplBase$5 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplBase$MediaServiceConnection found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplBase$MediaServiceConnection$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserImplBase$MediaServiceConnection$2 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaBrowserServiceCallbackImpl found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaItem found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$MediaItem$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$SearchCallback found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$SearchResultReceiver found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$ServiceBinderWrapper found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$Subscription found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaBrowserCompat$SubscriptionCallback found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaDescriptionCompat found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaDescriptionCompat$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaDescriptionCompat$Builder found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaMetadataCompat found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaMetadataCompat$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.MediaMetadataCompat$Builder found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.RatingCompat found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.RatingCompat$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.RatingCompat$StarStyle found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.RatingCompat$Style found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.IMediaControllerCallback found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.IMediaControllerCallback$Stub found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.IMediaControllerCallback$Stub$Proxy found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.IMediaSession found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.IMediaSession$Stub found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.IMediaSession$Stub$Proxy found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$Callback found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$Callback$MessageHandler found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$Callback$StubCompat found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$MediaControllerImpl found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21$ExtraBinderRequestResultReceiver found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21$ExtraCallback found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$MediaControllerImplBase found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$PlaybackInfo found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$TransportControls found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$TransportControlsApi21 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$TransportControlsApi23 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$TransportControlsApi24 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaControllerCompat$TransportControlsBase found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$Callback found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$MediaSessionImpl found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$MediaSessionImplApi21 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$MediaSessionImplApi21$ExtraSession found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase$Command found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase$MediaSessionStub found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase$MessageHandler found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$OnActiveChangeListener found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$QueueItem found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$QueueItem$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$ResultReceiverWrapper found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$ResultReceiverWrapper$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$Token found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.MediaSessionCompat$Token$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.ParcelableVolumeInfo found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.ParcelableVolumeInfo$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.PlaybackStateCompat found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.PlaybackStateCompat$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.PlaybackStateCompat$Actions found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.PlaybackStateCompat$Builder found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.PlaybackStateCompat$CustomAction found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.PlaybackStateCompat$CustomAction$1 found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.PlaybackStateCompat$CustomAction$Builder found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.PlaybackStateCompat$MediaKeyAction found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.PlaybackStateCompat$RepeatMode found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.media.session.PlaybackStateCompat$State found in modules media-1.6.0.aar -> media-1.6.0-runtime (androidx.media:media:1.6.0) and support-media-compat-25.3.1.aar -> support-media-compat-25.3.1-runtime (com.android.support:support-media-compat:25.3.1)
+     Duplicate class android.support.v4.os.IResultReceiver found in modules core-1.12.0.aar -> core-1.12.0-runtime (androidx.core:core:1.12.0) and support-compat-25.3.1.aar -> support-compat-25.3.1-runtime (com.android.support:support-compat:25.3.1)
+     Duplicate class android.support.v4.os.IResultReceiver$Stub found in modules core-1.12.0.aar -> core-1.12.0-runtime (androidx.core:core:1.12.0) and support-compat-25.3.1.aar -> support-compat-25.3.1-runtime (com.android.support:support-compat:25.3.1)
+     Duplicate class android.support.v4.os.IResultReceiver$Stub$Proxy found in modules core-1.12.0.aar -> core-1.12.0-runtime (androidx.core:core:1.12.0) and support-compat-25.3.1.aar -> support-compat-25.3.1-runtime (com.android.support:support-compat:25.3.1)
+     Duplicate class android.support.v4.os.ResultReceiver found in modules core-1.12.0.aar -> core-1.12.0-runtime (androidx.core:core:1.12.0) and support-compat-25.3.1.aar -> support-compat-25.3.1-runtime (com.android.support:support-compat:25.3.1)
+     Duplicate class android.support.v4.os.ResultReceiver$1 found in modules core-1.12.0.aar -> core-1.12.0-runtime (androidx.core:core:1.12.0) and support-compat-25.3.1.aar -> support-compat-25.3.1-runtime (com.android.support:support-compat:25.3.1)
+     Duplicate class android.support.v4.os.ResultReceiver$MyResultReceiver found in modules core-1.12.0.aar -> core-1.12.0-runtime (androidx.core:core:1.12.0) and support-compat-25.3.1.aar -> support-compat-25.3.1-runtime (com.android.support:support-compat:25.3.1)
+     Duplicate class android.support.v4.os.ResultReceiver$MyRunnable found in modules core-1.12.0.aar -> core-1.12.0-runtime (androidx.core:core:1.12.0) and support-compat-25.3.1.aar -> support-compat-25.3.1-runtime (com.android.support:support-compat:25.3.1)
+     
+     Go to the documentation to learn how to <a href="d.android.com/r/tools/classpath-sync-errors">Fix dependency resolution errors</a>.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 9s
+18 actionable tasks: 10 executed, 8 up-to-date

@@ -1,0 +1,185 @@
+Initialized native services in: /data/data/com.termux/files/home/.gradle/native
+Initialized jansi services in: /data/data/com.termux/files/home/.gradle/native
+The client will now receive all logging from the daemon (pid: 17212). The daemon log file: /data/data/com.termux/files/home/.gradle/daemon/9.3.1/daemon-17212.out.log
+Starting 8th build in daemon [uptime: 1 hrs 9 mins 38.403 secs, performance: 99%, GC rate: 0.00/s, heap usage: 2% of 512 MiB, non-heap usage: 34% of 384 MiB]
+Using 6 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Watching the file system is configured to be enabled if available
+File system watching is inactive
+Starting Build
+Settings evaluated using settings file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/settings.gradle'.
+Projects loaded. Root project using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build.gradle'.
+Included projects: [root project 'MusicRemotePhone', project ':app']
+
+> Configure project :
+Evaluating root project 'MusicRemotePhone' using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build.gradle'.
+
+> Configure project :app
+Evaluating project ':app' using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build.gradle'.
+Resolved plugin [id: 'com.android.application']
+Resolved plugin [id: 'org.jetbrains.kotlin.android']
+Using default execution profile
+Using Kotlin Gradle Plugin gradle85 variant
+All projects evaluated.
+Task name matched 'assembleDebug'
+Selected primary task 'assembleDebug' from project :
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:checkDebugAarMetadata', task ':app:generateDebugResValues', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':app:mergeDebugAssets', task ':app:compressDebugAssets', task ':app:desugarDebugFileDependencies', task ':app:dexBuilderDebug', task ':app:mergeDebugGlobalSynthetics', task ':app:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:mergeExtDexDebug', task ':app:mergeLibDexDebug', task ':app:mergeProjectDexDebug', task ':app:mergeDebugJniLibFolders', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug']
+Tasks that were excluded: []
+Resolve mutations for :app:preBuild (Thread[#472,Execution worker,5,main]) started.
+:app:preBuild (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[#472,Execution worker,5,main]) started.
+:app:preDebugBuild (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[#472,Execution worker,5,main]) started.
+:app:mergeDebugNativeDebugMetadata (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[#472,Execution worker,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':app:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[#472,Execution worker,5,main]) started.
+:app:checkDebugAarMetadata (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :app:generateDebugResValues (Thread[#475,Execution worker Thread 4,5,main]) started.
+:app:generateDebugResValues (Thread[#475,Execution worker Thread 4,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[#475,Execution worker Thread 4,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[#475,Execution worker Thread 4,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:generateDebugResources (Thread[#475,Execution worker Thread 4,5,main]) started.
+:app:generateDebugResources (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Skipping task ':app:generateDebugResources' as it has no actions.
+Resolve mutations for :app:mergeDebugResources (Thread[#472,Execution worker,5,main]) started.
+:app:mergeDebugResources (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+Caching disabled for task ':app:mergeDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+Resolve mutations for :app:packageDebugResources (Thread[#472,Execution worker,5,main]) started.
+:app:packageDebugResources (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[#472,Execution worker,5,main]) started.
+:app:parseDebugLocalResources (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[#472,Execution worker,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[#472,Execution worker,5,main]) started.
+:app:extractDeepLinksDebug (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+Resolve mutations for :app:processDebugMainManifest (Thread[#472,Execution worker,5,main]) started.
+:app:processDebugMainManifest (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:processDebugMainManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugMainManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugMainManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifest (Thread[#472,Execution worker,5,main]) started.
+:app:processDebugManifest (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:processDebugManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[#472,Execution worker,5,main]) started.
+:app:processDebugManifestForPackage (Thread[#472,Execution worker,5,main]) started.
+
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+Custom actions are attached to task ':app:processDebugManifestForPackage'.
+Caching disabled for task ':app:processDebugManifestForPackage' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+Resolve mutations for :app:processDebugResources (Thread[#472,Execution worker,5,main]) started.
+:app:processDebugResources (Thread[#472,Execution worker,5,main]) started.
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #1: Unexpected error output: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/831bc721d146d54942645317020a7695/transformed/aapt2-8.2.0-10154469-linux/aapt2: 2: Syntax error: Unterminated quoted string
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #0: Unexpected error output: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/831bc721d146d54942645317020a7695/transformed/aapt2-8.2.0-10154469-linux/aapt2: 2: Syntax error: Unterminated quoted string
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #2: Unexpected error output: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/831bc721d146d54942645317020a7695/transformed/aapt2-8.2.0-10154469-linux/aapt2: 2: Syntax error: Unterminated quoted string
+
+> Task :app:processDebugResources FAILED
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/13eecb652b8e2a1ee3e76f49c3c5f860/transformed/jetified-samsung-services-accessory-sdk-2.5.1 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1 because:
+  Build cache is disabled
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #0: starting
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #1: starting
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1/res/layout-v26/abc_screen_toolbar.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3154d29ae46b254f1d6f98c0b2a75992-97a91f73-1be6-4c83-b87b-20fde51fd3b1/transformed/androidx.appcompat/layout-v26_abc_screen_toolbar.xml.flat
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #2: starting
+
+[Incubating] Problems report is available at: file:///data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:processDebugResources'.
+> Could not resolve all files for configuration ':app:debugRuntimeClasspath'.
+   > Failed to transform samsung-services-accessory-sdk-2.5.1.aar (com.github.oceanbrasil:samsung-services-accessory-sdk:2.5.1) to match attributes {artifactType=android-compiled-dependencies-resources, org.gradle.category=library, org.gradle.libraryelements=jar, org.gradle.status=release, org.gradle.usage=java-runtime}.
+      > Execution failed for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/13eecb652b8e2a1ee3e76f49c3c5f860/transformed/jetified-samsung-services-accessory-sdk-2.5.1.
+         > AAPT2 aapt2-8.2.0-10154469-linux Daemon #0: Daemon startup failed
+           This should not happen under normal circumstances, please file an issue if it does.
+   > Failed to transform appcompat-1.6.1.aar (androidx.appcompat:appcompat:1.6.1) to match attributes {artifactType=android-compiled-dependencies-resources, org.gradle.category=library, org.gradle.dependency.bundling=external, org.gradle.libraryelements=aar, org.gradle.status=release, org.gradle.usage=java-runtime}.
+      > Execution failed for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1.
+         > AAPT2 aapt2-8.2.0-10154469-linux Daemon #2: Daemon startup failed
+           This should not happen under normal circumstances, please file an issue if it does.
+   > Failed to transform core-1.12.0.aar (androidx.core:core:1.12.0) to match attributes {artifactType=android-compiled-dependencies-resources, org.gradle.category=library, org.gradle.dependency.bundling=external, org.gradle.libraryelements=aar, org.gradle.status=release, org.gradle.usage=java-runtime}.
+      > Execution failed for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0.
+         > AAPT2 aapt2-8.2.0-10154469-linux Daemon #1: Daemon startup failed
+           This should not happen under normal circumstances, please file an issue if it does.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 1s
+12 actionable tasks: 1 executed, 11 up-to-date

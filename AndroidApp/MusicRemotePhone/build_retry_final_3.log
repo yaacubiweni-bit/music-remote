@@ -1,0 +1,1160 @@
+Initialized native services in: /data/data/com.termux/files/home/.gradle/native
+Initialized jansi services in: /data/data/com.termux/files/home/.gradle/native
+The client will now receive all logging from the daemon (pid: 17212). The daemon log file: /data/data/com.termux/files/home/.gradle/daemon/9.3.1/daemon-17212.out.log
+Starting 5th build in daemon [uptime: 1 hrs 1 mins 35.369 secs, performance: 99%, GC rate: 0.00/s, heap usage: 2% of 512 MiB, non-heap usage: 33% of 384 MiB]
+Using 6 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Watching the file system is configured to be enabled if available
+File system watching is inactive
+Starting Build
+Settings evaluated using settings file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/settings.gradle'.
+Projects loaded. Root project using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build.gradle'.
+Included projects: [root project 'MusicRemotePhone', project ':app']
+
+> Configure project :
+Evaluating root project 'MusicRemotePhone' using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build.gradle'.
+
+> Configure project :app
+Evaluating project ':app' using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build.gradle'.
+Resolved plugin [id: 'com.android.application']
+Resolved plugin [id: 'org.jetbrains.kotlin.android']
+Using default execution profile
+Using Kotlin Gradle Plugin gradle85 variant
+All projects evaluated.
+Task name matched 'assembleDebug'
+Selected primary task 'assembleDebug' from project :
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:checkDebugAarMetadata', task ':app:generateDebugResValues', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':app:mergeDebugAssets', task ':app:compressDebugAssets', task ':app:desugarDebugFileDependencies', task ':app:dexBuilderDebug', task ':app:mergeDebugGlobalSynthetics', task ':app:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:mergeExtDexDebug', task ':app:mergeLibDexDebug', task ':app:mergeProjectDexDebug', task ':app:mergeDebugJniLibFolders', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug']
+Tasks that were excluded: []
+Resolve mutations for :app:preBuild (Thread[#287,Execution worker,5,main]) started.
+:app:preBuild (Thread[#287,Execution worker,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[#287,Execution worker,5,main]) started.
+:app:preDebugBuild (Thread[#286,included builds,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[#286,included builds,5,main]) started.
+:app:mergeDebugNativeDebugMetadata (Thread[#286,included builds,5,main]) started.
+
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[#286,included builds,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[#286,included builds,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':app:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[#286,included builds,5,main]) started.
+:app:checkDebugAarMetadata (Thread[#286,included builds,5,main]) started.
+
+> Task :app:checkDebugAarMetadata
+Downloading https://dl.google.com/dl/android/maven2/androidx/constraintlayout/constraintlayout/1.1.3/constraintlayout-1.1.3.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download16649352856994629472bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/constraintlayout/constraintlayout-solver/1.1.3/constraintlayout-solver-1.1.3.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download4028394855590833544bin
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.github.oceanbrasil/samsung-services-accessory-sdk/2.5.1/dd8bf194ddb3b26fea26dbff1796ce58eb2e0fff/samsung-services-accessory-sdk-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.media/media/1.6.0/db8f393321275a13f52eb5ff28f96931f238865e/media-1.6.0.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.appcompat/appcompat/1.6.1/6c7577004b7ebbee5ed87d512b578dd20e3c8c31/appcompat-1.6.1.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.fragment/fragment/1.3.6/6391fc504e7c0f24051ac8b9da3f0ba4d1241dff/fragment-1.3.6.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.activity/activity/1.6.0/4bee9777c02790cb99e68cd397036b1d5508a630/activity-1.6.0.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.drawerlayout/drawerlayout/1.0.0/dd02c7e207136e1272b33815cc61e57676ed13a2/drawerlayout-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.appcompat/appcompat-resources/1.6.1/3fe43025e50b556f319b1ff82a730d5a376a31e/appcompat-resources-1.6.1.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.emoji2/emoji2-views-helper/1.2.0/4a22802fc9e88ad232522f04a35d1fdc3e5b4df0/emoji2-views-helper-1.2.0.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.emoji2/emoji2/1.2.0/2c95c9aa87788e4d9ce692ecfc961db004e57480/emoji2-1.2.0.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.vectordrawable/vectordrawable-animated/1.1.0/fcda1161354501471c30a4e077af6b5c4d4eddc6/vectordrawable-animated-1.1.0.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.vectordrawable/vectordrawable/1.1.0/eac7a364fff534035a2a6cb17770a1288315f69f/vectordrawable-1.1.0.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.viewpager/viewpager/1.0.0/1f90e13820f96c2fb868f9674079a551678d68b2/viewpager-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/976834084f8192c3a6ed661feb7e9ff3/transformed/jetified-emoji2-views-helper-1.2.0.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/5ef5ca321709bc926bde403b829aea43/transformed/jetified-appcompat-resources-1.6.1.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.customview/customview/1.0.0/30f5ff6075d112f8076e733b24410e68159735b6/customview-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2233be39b78d8c383401db32bb12d909/transformed/jetified-appcompat-resources-1.6.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0db3018e9cb3d55ca7d3a765f6489676/transformed/jetified-emoji2-views-helper-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.loader/loader/1.0.0/8af8b6cec0da85c207d03e15840e0722cbc71e70/loader-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.core/core/1.12.0/5aa3088ed93ba8ebaea2b8a83befdfa829339e7a/core-1.12.0.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-viewmodel/2.5.1/81fe3e2d11ed12be941b71dbea223aa3e64c6903/lifecycle-viewmodel-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.core/core-ktx/1.12.0/1b80a40d6f34eb52c8de87c186feb57aa2a43ada/core-ktx-1.12.0.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.savedstate/savedstate/1.2.0/bcaeef765339b976946cc9e891536713af651ebc/savedstate-1.2.0.aar because:
+  Build cache is disabled
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/409a31c65d470f70e5cff6e2ac43d31a/transformed/jetified-emoji2-1.2.0.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-viewmodel-savedstate/2.5.1/35860ecab7b49f43ab38d9afffbf37847192e156/lifecycle-viewmodel-savedstate-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/be2af649aeb9d8b21e0518bff00374f5/transformed/jetified-savedstate-1.2.0.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-experimental/1.3.0/5087c6f545117dcd474e69e1a93cacec9d7334af/annotation-experimental-1.3.0.aar because:
+  Build cache is disabled
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a2a7059b0b91f871423dd49260f9ddd4/transformed/jetified-savedstate-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/106659a631bf53d1837b84f5871704d9/transformed/jetified-activity-1.6.0.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.versionedparcelable/versionedparcelable/1.1.1/18e18071e7715679e0593c570217edeb5ca48b9e/versionedparcelable-1.1.1.aar because:
+  Build cache is disabled
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f108e5e3919d0524a75a3e4e7075a450/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.cursoradapter/cursoradapter/1.0.0/74014983a86b83cbce534dec4e7aa9312f5f5d82/cursoradapter-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/92f17380b979c19de2cc49d089d7cfda/transformed/jetified-annotation-experimental-1.3.0.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-process/2.4.1/3e9686bbec67987b55502f4e4a2d662734d5781c/lifecycle-process-2.4.1.aar because:
+  Build cache is disabled
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6aefe384aa2b5d75a021cdbf6a5e166/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-runtime/2.5.1/26e3d5564fe875473320ad0c15cab765099be8c2/lifecycle-runtime-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b17cb7b16654cf7e6db9a471f8bc314/transformed/jetified-core-ktx-1.12.0.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/46fa759ddbd1c00f2bf6982445a173f9/transformed/jetified-lifecycle-process-2.4.1.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/75ebcffa69eb99be7cf91b5825234ced/transformed/jetified-core-ktx-1.12.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.interpolator/interpolator/1.0.0/8a01fa254a23b9388571eb6334b03707c7d122d7/interpolator-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4bb99711de46d9663da3f463957a0997/transformed/jetified-annotation-experimental-1.3.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.tracing/tracing/1.0.0/69cef34711dffbc517e7a0a419ec4a98f84f496a/tracing-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.startup/startup-runtime/1.1.1/9d4ba67056aff98b69eadc1477c19a1e67cb9470/startup-runtime-1.1.1.aar because:
+  Build cache is disabled
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0fdf1111233f6c1e091f3a36700bd16e/transformed/jetified-activity-1.6.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/09161310198be5efb179b3861de427f4/transformed/jetified-lifecycle-process-2.4.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a22442e57c1f6e93519dc7b6355eaba1/transformed/jetified-tracing-1.0.0.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-livedata/2.0.0/c17007cd0b21d6401910b0becdd16c438c68a9af/lifecycle-livedata-2.0.0.aar because:
+  Build cache is disabled
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1ecb6b8e82ea4547fa5bc77f718bd456/transformed/jetified-startup-runtime-1.1.1.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/12002297107e53ddfdef9a7eeb284bf6/transformed/jetified-tracing-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-livedata-core/2.5.1/a55defc29b52baf41304c058c91dba38b5c7651c/lifecycle-livedata-core-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/40a07ba4a65cd463559e69414748079b/transformed/jetified-startup-runtime-1.1.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-runtime/2.1.0/2df0e03029caae7863ccb4825addaadc8ab6780c/core-runtime-2.1.0.aar because:
+  Build cache is disabled
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/d781b8191ed58a553a660c09e95f2b3b/transformed/jetified-samsung-services-accessory-sdk-2.5.1.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/13eecb652b8e2a1ee3e76f49c3c5f860/transformed/jetified-samsung-services-accessory-sdk-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Downloading https://dl.google.com/dl/android/maven2/androidx/constraintlayout/constraintlayout/1.1.3/constraintlayout-1.1.3.aar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download15865948709375691490bin
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.constraintlayout/constraintlayout/1.1.3/2d92d69c428d9d36fd09f5669ec4e60a1e8859a/constraintlayout-1.1.3.aar because:
+  Build cache is disabled
+Caching disabled for ExtractAarTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.constraintlayout/constraintlayout/1.1.3/2d92d69c428d9d36fd09f5669ec4e60a1e8859a/constraintlayout-1.1.3.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8b04cccbaa328ee2325f2a5e5c95dce1/transformed/constraintlayout-1.1.3 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Resolve mutations for :app:generateDebugResValues (Thread[#286,included builds,5,main]) started.
+:app:generateDebugResValues (Thread[#286,included builds,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[#286,included builds,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[#286,included builds,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/13eecb652b8e2a1ee3e76f49c3c5f860/transformed/jetified-samsung-services-accessory-sdk-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0db3018e9cb3d55ca7d3a765f6489676/transformed/jetified-emoji2-views-helper-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2233be39b78d8c383401db32bb12d909/transformed/jetified-appcompat-resources-1.6.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6aefe384aa2b5d75a021cdbf6a5e166/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/75ebcffa69eb99be7cf91b5825234ced/transformed/jetified-core-ktx-1.12.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a2a7059b0b91f871423dd49260f9ddd4/transformed/jetified-savedstate-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4bb99711de46d9663da3f463957a0997/transformed/jetified-annotation-experimental-1.3.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/40a07ba4a65cd463559e69414748079b/transformed/jetified-startup-runtime-1.1.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/09161310198be5efb179b3861de427f4/transformed/jetified-lifecycle-process-2.4.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/12002297107e53ddfdef9a7eeb284bf6/transformed/jetified-tracing-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0fdf1111233f6c1e091f3a36700bd16e/transformed/jetified-activity-1.6.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8b04cccbaa328ee2325f2a5e5c95dce1/transformed/constraintlayout-1.1.3 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:mapDebugSourceSetPaths' is not up-to-date because:
+  Input property 'librarySourceSets' file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1/res/anim has been removed.
+  Input property 'librarySourceSets' file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1/res/anim/abc_fade_in.xml has been removed.
+  Input property 'librarySourceSets' file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1/res/anim/abc_fade_out.xml has been removed.
+  and more...
+Resolve mutations for :app:generateDebugResources (Thread[#286,included builds,5,main]) started.
+:app:generateDebugResources (Thread[#286,included builds,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Skipping task ':app:generateDebugResources' as it has no actions.
+Resolve mutations for :app:mergeDebugResources (Thread[#286,included builds,5,main]) started.
+:app:mergeDebugResources (Thread[#286,included builds,5,main]) started.
+Resolve mutations for :app:packageDebugResources (Thread[#290,Execution worker Thread 4,5,main]) started.
+:app:packageDebugResources (Thread[#290,Execution worker Thread 4,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[#290,Execution worker Thread 4,5,main]) started.
+:app:parseDebugLocalResources (Thread[#290,Execution worker Thread 4,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[#290,Execution worker Thread 4,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[#290,Execution worker Thread 4,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[#290,Execution worker Thread 4,5,main]) started.
+:app:extractDeepLinksDebug (Thread[#290,Execution worker Thread 4,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+Resolve mutations for :app:processDebugMainManifest (Thread[#290,Execution worker Thread 4,5,main]) started.
+:app:processDebugMainManifest (Thread[#290,Execution worker Thread 4,5,main]) started.
+
+> Task :app:mergeDebugResources
+Caching disabled for task ':app:mergeDebugResources' because:
+  Build cache is disabled
+Task ':app:mergeDebugResources' is not up-to-date because:
+  Input property 'resourcesComputer.librarySourceSets' file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1/res/anim has been removed.
+  Input property 'resourcesComputer.librarySourceSets' file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1/res/anim/abc_fade_in.xml has been removed.
+  Input property 'resourcesComputer.librarySourceSets' file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/86a9e421798d44d07c775aba330f40d1/transformed/appcompat-v7-25.3.1/res/anim/abc_fade_out.xml has been removed.
+  and more...
+Changed Resource sets: full task run!
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-watch-v21/values-watch-v21.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-watch-v21_values-watch-v21.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-hi/values-hi.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-hi_values-hi.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-pt/values-pt.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-pt_values-pt.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-hy/values-hy.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-hy_values-hy.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-v16/values-v16.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-v16_values-v16.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values/values.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values_values.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-zh-rHK/values-zh-rHK.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-zh-rHK_values-zh-rHK.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ar/values-ar.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ar_values-ar.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-v22/values-v22.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-v22_values-v22.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-v18/values-v18.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-v18_values-v18.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-is/values-is.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-is_values-is.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-as/values-as.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-as_values-as.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-v26/values-v26.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-v26_values-v26.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-v25/values-v25.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-v25_values-v25.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-bg/values-bg.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-bg_values-bg.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-sk/values-sk.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-sk_values-sk.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ro/values-ro.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ro_values-ro.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-km/values-km.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-km_values-km.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-af/values-af.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-af_values-af.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-hr/values-hr.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-hr_values-hr.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-b+sr+Latn/values-b+sr+Latn.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-b+sr+Latn_values-b+sr+Latn.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ky/values-ky.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ky_values-ky.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-tl/values-tl.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-tl_values-tl.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ja/values-ja.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ja_values-ja.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-lo/values-lo.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-lo_values-lo.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-bn/values-bn.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-bn_values-bn.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-zu/values-zu.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-zu_values-zu.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ru/values-ru.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ru_values-ru.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ka/values-ka.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ka_values-ka.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-sl/values-sl.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-sl_values-sl.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-kk/values-kk.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-kk_values-kk.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ta/values-ta.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ta_values-ta.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-sv/values-sv.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-sv_values-sv.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-th/values-th.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-th_values-th.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-mk/values-mk.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-mk_values-mk.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-de/values-de.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-de_values-de.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ms/values-ms.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ms_values-ms.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-eu/values-eu.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-eu_values-eu.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ur/values-ur.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ur_values-ur.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-pt-rBR/values-pt-rBR.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-pt-rBR_values-pt-rBR.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-fa/values-fa.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-fa_values-fa.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-large-v4/values-large-v4.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-large-v4_values-large-v4.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-fr-rCA/values-fr-rCA.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-fr-rCA_values-fr-rCA.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-gu/values-gu.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-gu_values-gu.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-et/values-et.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-et_values-et.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ne/values-ne.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ne_values-ne.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-watch-v20/values-watch-v20.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-watch-v20_values-watch-v20.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-fr/values-fr.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-fr_values-fr.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-v17/values-v17.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-v17_values-v17.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-it/values-it.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-it_values-it.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ldltr-v21/values-ldltr-v21.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ldltr-v21_values-ldltr-v21.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-gl/values-gl.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-gl_values-gl.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-am/values-am.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-am_values-am.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-v21/values-v21.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-v21_values-v21.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-es-rUS/values-es-rUS.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-es-rUS_values-es-rUS.arsc.flat
+Compiling xml file /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/mipmap-anydpi-v26_ic_launcher.xml.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-v24/values-v24.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-v24_values-v24.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-sw600dp-v13/values-sw600dp-v13.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-sw600dp-v13_values-sw600dp-v13.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-en-rCA/values-en-rCA.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-en-rCA_values-en-rCA.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ca/values-ca.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ca_values-ca.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ko/values-ko.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ko_values-ko.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-az/values-az.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-az_values-az.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-h720dp-v13/values-h720dp-v13.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-h720dp-v13_values-h720dp-v13.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-v28/values-v28.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-v28_values-v28.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-tr/values-tr.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-tr_values-tr.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-bs/values-bs.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-bs_values-bs.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-en-rIN/values-en-rIN.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-en-rIN_values-en-rIN.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-sq/values-sq.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-sq_values-sq.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-kn/values-kn.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-kn_values-kn.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-uz/values-uz.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-uz_values-uz.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-cs/values-cs.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-cs_values-cs.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-da/values-da.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-da_values-da.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-my/values-my.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-my_values-my.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-lv/values-lv.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-lv_values-lv.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-mn/values-mn.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-mn_values-mn.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-zh-rTW/values-zh-rTW.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-zh-rTW_values-zh-rTW.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-nb/values-nb.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-nb_values-nb.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-zh-rCN/values-zh-rCN.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-zh-rCN_values-zh-rCN.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-xlarge-v4/values-xlarge-v4.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-xlarge-v4_values-xlarge-v4.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-en-rGB/values-en-rGB.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-en-rGB_values-en-rGB.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-port/values-port.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-port_values-port.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-lt/values-lt.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-lt_values-lt.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-fi/values-fi.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-fi_values-fi.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-pl/values-pl.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-pl_values-pl.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-land/values-land.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-land_values-land.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-ml/values-ml.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-ml_values-ml.arsc.flat
+Compiling xml file /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/mipmap-anydpi-v26_ic_launcher_round.xml.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-el/values-el.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-el_values-el.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-vi/values-vi.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-vi_values-vi.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-nl/values-nl.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-nl_values-nl.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-hdpi-v4/values-hdpi-v4.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-hdpi-v4_values-hdpi-v4.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-pa/values-pa.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-pa_values-pa.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-hu/values-hu.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-hu_values-hu.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-in/values-in.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-in_values-in.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-iw/values-iw.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-iw_values-iw.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-v23/values-v23.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-v23_values-v23.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-pt-rPT/values-pt-rPT.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-pt-rPT_values-pt-rPT.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-be/values-be.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-be_values-be.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-si/values-si.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-si_values-si.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-sr/values-sr.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-sr_values-sr.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-sw/values-sw.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-sw_values-sw.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-te/values-te.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-te_values-te.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-en-rAU/values-en-rAU.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-en-rAU_values-en-rAU.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-uk/values-uk.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-uk_values-uk.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-mr/values-mr.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-mr_values-mr.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-es/values-es.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-es_values-es.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-night-v8/values-night-v8.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-night-v8_values-night-v8.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-en-rXC/values-en-rXC.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-en-rXC_values-en-rXC.arsc.flat
+Compiling XML table /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values-or/values-or.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/values-or_values-or.arsc.flat
+Compiling xml file /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/res/xml/accessoryservices.xml to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_res/debug/xml_accessoryservices.xml.flat
+
+> Task :app:processDebugMainManifest
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/13eecb652b8e2a1ee3e76f49c3c5f860/transformed/jetified-samsung-services-accessory-sdk-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6aefe384aa2b5d75a021cdbf6a5e166/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/75ebcffa69eb99be7cf91b5825234ced/transformed/jetified-core-ktx-1.12.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a2a7059b0b91f871423dd49260f9ddd4/transformed/jetified-savedstate-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4bb99711de46d9663da3f463957a0997/transformed/jetified-annotation-experimental-1.3.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/09161310198be5efb179b3861de427f4/transformed/jetified-lifecycle-process-2.4.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/40a07ba4a65cd463559e69414748079b/transformed/jetified-startup-runtime-1.1.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/12002297107e53ddfdef9a7eeb284bf6/transformed/jetified-tracing-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8b04cccbaa328ee2325f2a5e5c95dce1/transformed/constraintlayout-1.1.3 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0db3018e9cb3d55ca7d3a765f6489676/transformed/jetified-emoji2-views-helper-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0fdf1111233f6c1e091f3a36700bd16e/transformed/jetified-activity-1.6.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2233be39b78d8c383401db32bb12d909/transformed/jetified-appcompat-resources-1.6.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/13eecb652b8e2a1ee3e76f49c3c5f860/transformed/jetified-samsung-services-accessory-sdk-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2233be39b78d8c383401db32bb12d909/transformed/jetified-appcompat-resources-1.6.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0fdf1111233f6c1e091f3a36700bd16e/transformed/jetified-activity-1.6.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0db3018e9cb3d55ca7d3a765f6489676/transformed/jetified-emoji2-views-helper-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6aefe384aa2b5d75a021cdbf6a5e166/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/75ebcffa69eb99be7cf91b5825234ced/transformed/jetified-core-ktx-1.12.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4bb99711de46d9663da3f463957a0997/transformed/jetified-annotation-experimental-1.3.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/09161310198be5efb179b3861de427f4/transformed/jetified-lifecycle-process-2.4.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a2a7059b0b91f871423dd49260f9ddd4/transformed/jetified-savedstate-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/40a07ba4a65cd463559e69414748079b/transformed/jetified-startup-runtime-1.1.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/12002297107e53ddfdef9a7eeb284bf6/transformed/jetified-tracing-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8b04cccbaa328ee2325f2a5e5c95dce1/transformed/constraintlayout-1.1.3 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:processDebugMainManifest' because:
+  Build cache is disabled
+Task ':app:processDebugMainManifest' is not up-to-date because:
+  Input property 'manifests' file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/600d4623df0d51765977c10fb0ec8f1e/transformed/support-vector-drawable-25.3.1/AndroidManifest.xml has been removed.
+  Input property 'manifests' file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/c2d7a37e4ea839d33951c974235fa739/transformed/support-media-compat-25.3.1/AndroidManifest.xml has been removed.
+  Input property 'manifests' file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a56427b8b6ba5dc18165b020d8fc2dc9/transformed/constraint-layout-1.0.2/AndroidManifest.xml has been removed.
+  and more...
+package="com.example.musicremote" found in source AndroidManifest.xml: /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.example.musicremote" from the source AndroidManifest.xml: /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml.
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/13eecb652b8e2a1ee3e76f49c3c5f860/transformed/jetified-samsung-services-accessory-sdk-2.5.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2233be39b78d8c383401db32bb12d909/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0fdf1111233f6c1e091f3a36700bd16e/transformed/jetified-activity-1.6.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9200ac10b79651b8fb13f7bf2141eace/transformed/drawerlayout-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0db3018e9cb3d55ca7d3a765f6489676/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/14dbca080097289eb4d8025b1e4af1c5/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1a9804eda8f729caa95c9f10a0a18823/transformed/vectordrawable-1.1.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/275c1e5c9e5df9155331a344ff0a4896/transformed/viewpager-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/63663138832597b51de12ffa5fc56e3d/transformed/customview-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/52bd9e1ef701b0016d35339b1717c0b0/transformed/loader-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e0b9f14c5ba3fdd5b73a69c7a024678b/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6aefe384aa2b5d75a021cdbf6a5e166/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/75ebcffa69eb99be7cf91b5825234ced/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a2a7059b0b91f871423dd49260f9ddd4/transformed/jetified-savedstate-1.2.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4bb99711de46d9663da3f463957a0997/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/484f580b1dfd2cddc011fed3c4ceab89/transformed/cursoradapter-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/09161310198be5efb179b3861de427f4/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/69e2faa71fce6a53e19e2bf417321c0c/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/ad70adc5f2bcceccfdca8a2fe5f35c8c/transformed/interpolator-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/40a07ba4a65cd463559e69414748079b/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/12002297107e53ddfdef9a7eeb284bf6/transformed/jetified-tracing-1.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/71d617f75039587059ffd2a73e1121f5/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f41d3c31a491ea33587edb1a06f575cb/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/28860080d402a0b12e10bf0c528fd4ec/transformed/core-runtime-2.1.0/AndroidManifest.xml
+Loading library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8b04cccbaa328ee2325f2a5e5c95dce1/transformed/constraintlayout-1.1.3/AndroidManifest.xml
+Merging main manifest /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml
+
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/13eecb652b8e2a1ee3e76f49c3c5f860/transformed/jetified-samsung-services-accessory-sdk-2.5.1/AndroidManifest.xml
+Merging manifest with lower [com.github.oceanbrasil:samsung-services-accessory-sdk:2.5.1] AndroidManifest.xml:2:1-27:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.github.oceanbrasil:samsung-services-accessory-sdk:2.5.1] AndroidManifest.xml:23:5-25:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2233be39b78d8c383401db32bb12d909/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml
+Merging manifest with lower [androidx.appcompat:appcompat-resources:1.6.1] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.appcompat:appcompat-resources:1.6.1] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1/AndroidManifest.xml
+Merging manifest with lower [androidx.appcompat:appcompat:1.6.1] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.appcompat:appcompat:1.6.1] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/AndroidManifest.xml
+Merging manifest with lower [androidx.media:media:1.6.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.media:media:1.6.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/AndroidManifest.xml
+Merging manifest with lower [androidx.fragment:fragment:1.3.6] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.fragment:fragment:1.3.6] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0fdf1111233f6c1e091f3a36700bd16e/transformed/jetified-activity-1.6.0/AndroidManifest.xml
+Merging manifest with lower [androidx.activity:activity:1.6.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.activity:activity:1.6.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9200ac10b79651b8fb13f7bf2141eace/transformed/drawerlayout-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.drawerlayout:drawerlayout:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.drawerlayout:drawerlayout:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0db3018e9cb3d55ca7d3a765f6489676/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml
+Merging manifest with lower [androidx.emoji2:emoji2-views-helper:1.2.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.emoji2:emoji2-views-helper:1.2.0] AndroidManifest.xml:5:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml
+Merging manifest with lower [androidx.emoji2:emoji2:1.2.0] AndroidManifest.xml:17:1-35:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.emoji2:emoji2:1.2.0] AndroidManifest.xml:21:5-44
+application defined in both files...
+Merging application with lower [androidx.emoji2:emoji2:1.2.0] AndroidManifest.xml:23:5-33:19
+Adopted [provider: null]
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/14dbca080097289eb4d8025b1e4af1c5/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml
+Merging manifest with lower [androidx.vectordrawable:vectordrawable-animated:1.1.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.vectordrawable:vectordrawable-animated:1.1.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1a9804eda8f729caa95c9f10a0a18823/transformed/vectordrawable-1.1.0/AndroidManifest.xml
+Merging manifest with lower [androidx.vectordrawable:vectordrawable:1.1.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.vectordrawable:vectordrawable:1.1.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/275c1e5c9e5df9155331a344ff0a4896/transformed/viewpager-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.viewpager:viewpager:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.viewpager:viewpager:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/63663138832597b51de12ffa5fc56e3d/transformed/customview-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.customview:customview:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.customview:customview:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/52bd9e1ef701b0016d35339b1717c0b0/transformed/loader-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.loader:loader:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.loader:loader:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml
+Merging manifest with lower [androidx.core:core:1.12.0] AndroidManifest.xml:17:1-30:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.core:core:1.12.0] AndroidManifest.xml:20:5-44
+Adopted [permission: null]
+Adopted [uses-permission: null]
+application defined in both files...
+Merging application with lower [androidx.core:core:1.12.0] AndroidManifest.xml:28:5-89
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e0b9f14c5ba3fdd5b73a69c7a024678b/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel:2.5.1] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel:2.5.1] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6aefe384aa2b5d75a021cdbf6a5e166/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/75ebcffa69eb99be7cf91b5825234ced/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml
+Merging manifest with lower [androidx.core:core-ktx:1.12.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.core:core-ktx:1.12.0] AndroidManifest.xml:5:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a2a7059b0b91f871423dd49260f9ddd4/transformed/jetified-savedstate-1.2.0/AndroidManifest.xml
+Merging manifest with lower [androidx.savedstate:savedstate:1.2.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.savedstate:savedstate:1.2.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4bb99711de46d9663da3f463957a0997/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml
+Merging manifest with lower [androidx.annotation:annotation-experimental:1.3.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.annotation:annotation-experimental:1.3.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1/AndroidManifest.xml
+Merging manifest with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:17:1-27:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:20:5-22:41
+application defined in both files...
+Merging application with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:24:5-25:19
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/484f580b1dfd2cddc011fed3c4ceab89/transformed/cursoradapter-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.cursoradapter:cursoradapter:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.cursoradapter:cursoradapter:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/09161310198be5efb179b3861de427f4/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-process:2.4.1] AndroidManifest.xml:17:1-37:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-process:2.4.1] AndroidManifest.xml:21:5-23:41
+application defined in both files...
+Merging application with lower [androidx.lifecycle:lifecycle-process:2.4.1] AndroidManifest.xml:25:5-35:19
+provider#androidx.startup.InitializationProvider defined in both files...
+Merging provider#androidx.startup.InitializationProvider with lower [androidx.lifecycle:lifecycle-process:2.4.1] AndroidManifest.xml:26:9-34:20
+Adopted [meta-data: null]
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/69e2faa71fce6a53e19e2bf417321c0c/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-runtime:2.5.1] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-runtime:2.5.1] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/ad70adc5f2bcceccfdca8a2fe5f35c8c/transformed/interpolator-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.interpolator:interpolator:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.interpolator:interpolator:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/40a07ba4a65cd463559e69414748079b/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml
+Merging manifest with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:17:1-33:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:21:5-23:41
+application defined in both files...
+Merging application with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:25:5-31:19
+provider#androidx.startup.InitializationProvider defined in both files...
+Merging provider#androidx.startup.InitializationProvider with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:26:9-30:34
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/12002297107e53ddfdef9a7eeb284bf6/transformed/jetified-tracing-1.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.tracing:tracing:1.0.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.tracing:tracing:1.0.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/71d617f75039587059ffd2a73e1121f5/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-livedata:2.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-livedata:2.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f41d3c31a491ea33587edb1a06f575cb/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-livedata-core:2.5.1] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-livedata-core:2.5.1] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/28860080d402a0b12e10bf0c528fd4ec/transformed/core-runtime-2.1.0/AndroidManifest.xml
+Merging manifest with lower [androidx.arch.core:core-runtime:2.1.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.arch.core:core-runtime:2.1.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8b04cccbaa328ee2325f2a5e5c95dce1/transformed/constraintlayout-1.1.3/AndroidManifest.xml
+Merging manifest with lower [androidx.constraintlayout:constraintlayout:1.1.3] AndroidManifest.xml:2:1-11:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.constraintlayout:constraintlayout:1.1.3] AndroidManifest.xml:5:5-7:41
+application defined in both files...
+Merging application with lower [androidx.constraintlayout:constraintlayout:1.1.3] AndroidManifest.xml:9:5-20
+Merging result: SUCCESS
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.musicremote"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+11-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:5:5-77
+11-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:5:22-74
+12    <uses-permission android:name="com.samsung.android.providers.context.permission.WRITE_USE_APP_FEATURE_SURVEY" />
+12-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:6:5-117
+12-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:6:22-114
+13    <uses-permission android:name="com.samsung.accessory.permission.ACCESSORY_FRAMEWORK" />
+13-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:7:5-92
+13-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:7:22-89
+14
+15    <permission
+15-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+16        android:name="com.example.musicremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.example.musicremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:9:5-29:19
+22        android:allowBackup="true"
+22-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:10:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:icon="@mipmap/ic_launcher"
+26-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:11:9-43
+27        android:label="@string/app_name"
+27-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:12:9-41
+28        android:roundIcon="@mipmap/ic_launcher_round"
+28-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:13:9-54
+29        android:supportsRtl="true"
+29-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:14:9-35
+30        android:theme="@style/Theme.MusicRemotePhone" >
+30-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:15:9-54
+31        <receiver
+31-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:17:9-23:20
+32            android:name="com.samsung.android.sdk.accessory.RegisterUponInstallReceiver"
+32-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:18:13-89
+33            android:exported="true" >
+33-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:19:13-36
+34            <intent-filter>
+34-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:20:13-22:29
+35                <action android:name="com.samsung.accessory.action.REGISTER_AGENT" />
+35-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:21:17-86
+35-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:21:25-83
+36            </intent-filter>
+37        </receiver>
+38
+39        <service
+39-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:25:9-27:39
+40            android:name="com.example.musicremote.MusicControlService"
+40-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:26:13-48
+41            android:exported="true" />
+41-->/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:27:13-36
+42
+43        <provider
+43-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+44            android:name="androidx.startup.InitializationProvider"
+44-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+45            android:authorities="com.example.musicremote.androidx-startup"
+45-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+46            android:exported="false" >
+46-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+47            <meta-data
+47-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+48                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+48-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+49                android:value="androidx.startup" />
+49-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+50            <meta-data
+50-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/09161310198be5efb179b3861de427f4/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+51                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+51-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/09161310198be5efb179b3861de427f4/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+52                android:value="androidx.startup" />
+52-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/09161310198be5efb179b3861de427f4/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+53        </provider>
+54    </application>
+55
+56</manifest>
+
+Merged manifest saved to /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_manifest/debug/AndroidManifest.xml
+Resolve mutations for :app:processDebugManifest (Thread[#286,included builds,5,main]) started.
+:app:processDebugManifest (Thread[#286,included builds,5,main]) started.
+
+> Task :app:processDebugManifest
+Caching disabled for task ':app:processDebugManifest' because:
+  Build cache is disabled
+Task ':app:processDebugManifest' is not up-to-date because:
+  Input property 'mainMergedManifest' file /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_manifest/debug/AndroidManifest.xml has changed.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[#286,included builds,5,main]) started.
+:app:processDebugManifestForPackage (Thread[#286,included builds,5,main]) started.
+Resolve mutations for :app:javaPreCompileDebug (Thread[#290,Execution worker Thread 4,5,main]) started.
+:app:javaPreCompileDebug (Thread[#290,Execution worker Thread 4,5,main]) started.
+
+> Task :app:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':app:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':app:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :app:mergeDebugShaders (Thread[#290,Execution worker Thread 4,5,main]) started.
+:app:mergeDebugShaders (Thread[#289,Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':app:mergeDebugShaders' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugShaders' as it is up-to-date.
+Resolve mutations for :app:compileDebugShaders (Thread[#289,Execution worker Thread 3,5,main]) started.
+:app:compileDebugShaders (Thread[#289,Execution worker Thread 3,5,main]) started.
+
+> Task :app:compileDebugShaders NO-SOURCE
+Skipping task ':app:compileDebugShaders' as it has no source files and no previous output files.
+Resolve mutations for :app:generateDebugAssets (Thread[#289,Execution worker Thread 3,5,main]) started.
+:app:generateDebugAssets (Thread[#289,Execution worker Thread 3,5,main]) started.
+
+> Task :app:generateDebugAssets UP-TO-DATE
+Skipping task ':app:generateDebugAssets' as it has no actions.
+Resolve mutations for :app:mergeDebugAssets (Thread[#289,Execution worker Thread 3,5,main]) started.
+:app:mergeDebugAssets (Thread[#289,Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeDebugAssets UP-TO-DATE
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2233be39b78d8c383401db32bb12d909/transformed/jetified-appcompat-resources-1.6.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0fdf1111233f6c1e091f3a36700bd16e/transformed/jetified-activity-1.6.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0db3018e9cb3d55ca7d3a765f6489676/transformed/jetified-emoji2-views-helper-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/13eecb652b8e2a1ee3e76f49c3c5f860/transformed/jetified-samsung-services-accessory-sdk-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6aefe384aa2b5d75a021cdbf6a5e166/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a2a7059b0b91f871423dd49260f9ddd4/transformed/jetified-savedstate-1.2.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4bb99711de46d9663da3f463957a0997/transformed/jetified-annotation-experimental-1.3.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/09161310198be5efb179b3861de427f4/transformed/jetified-lifecycle-process-2.4.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/40a07ba4a65cd463559e69414748079b/transformed/jetified-startup-runtime-1.1.1 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/75ebcffa69eb99be7cf91b5825234ced/transformed/jetified-core-ktx-1.12.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/12002297107e53ddfdef9a7eeb284bf6/transformed/jetified-tracing-1.0.0 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8b04cccbaa328ee2325f2a5e5c95dce1/transformed/constraintlayout-1.1.3 because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:mergeDebugAssets' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugAssets' as it is up-to-date.
+Resolve mutations for :app:compressDebugAssets (Thread[#289,Execution worker Thread 3,5,main]) started.
+:app:compressDebugAssets (Thread[#289,Execution worker Thread 3,5,main]) started.
+
+> Task :app:compressDebugAssets UP-TO-DATE
+Caching disabled for task ':app:compressDebugAssets' because:
+  Build cache is disabled
+Skipping task ':app:compressDebugAssets' as it is up-to-date.
+Resolve mutations for :app:desugarDebugFileDependencies (Thread[#289,Execution worker Thread 3,5,main]) started.
+:app:desugarDebugFileDependencies (Thread[#289,Execution worker Thread 3,5,main]) started.
+
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+Caching disabled for task ':app:desugarDebugFileDependencies' because:
+  Build cache is disabled
+Skipping task ':app:desugarDebugFileDependencies' as it is up-to-date.
+Resolve mutations for :app:checkDebugDuplicateClasses (Thread[#289,Execution worker Thread 3,5,main]) started.
+:app:checkDebugDuplicateClasses (Thread[#289,Execution worker Thread 3,5,main]) started.
+
+> Task :app:processDebugManifestForPackage
+Custom actions are attached to task ':app:processDebugManifestForPackage'.
+Caching disabled for task ':app:processDebugManifestForPackage' because:
+  Build cache is disabled
+Task ':app:processDebugManifestForPackage' is not up-to-date because:
+  Input property 'mergedManifests' file /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build/intermediates/merged_manifests/debug/AndroidManifest.xml has changed.
+Resolve mutations for :app:processDebugResources (Thread[#286,included builds,5,main]) started.
+
+> Task :app:checkDebugDuplicateClasses
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/d781b8191ed58a553a660c09e95f2b3b/transformed/jetified-samsung-services-accessory-sdk-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/5ef5ca321709bc926bde403b829aea43/transformed/jetified-appcompat-resources-1.6.1.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/106659a631bf53d1837b84f5871704d9/transformed/jetified-activity-1.6.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfc521d4b3094d2234def1b0a5d46ada/transformed/jetified-appcompat-resources-1.6.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/976834084f8192c3a6ed661feb7e9ff3/transformed/jetified-emoji2-views-helper-1.2.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/6254fe18615832d3aff7bbcf6a760117/transformed/jetified-activity-1.6.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/409a31c65d470f70e5cff6e2ac43d31a/transformed/jetified-emoji2-1.2.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/fdbc676e96198693911ab1d29a85d4c8/transformed/jetified-emoji2-views-helper-1.2.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b17cb7b16654cf7e6db9a471f8bc314/transformed/jetified-core-ktx-1.12.0.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/be2af649aeb9d8b21e0518bff00374f5/transformed/jetified-savedstate-1.2.0.aar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f108e5e3919d0524a75a3e4e7075a450/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8b1f05f6b85a73f56d87de318e9c7b0c/transformed/jetified-savedstate-1.2.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e49dea1e6ac3a1a6b96506d23f5bdd10/transformed/jetified-core-ktx-1.12.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8c8adcd8a46009c92c08c37ab4b8bab5/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/92f17380b979c19de2cc49d089d7cfda/transformed/jetified-annotation-experimental-1.3.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/99a04f1643f506d3f8ac8335786a84c1/transformed/jetified-emoji2-1.2.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8366c7c492304d9bc698b59d42f6f7df/transformed/jetified-annotation-experimental-1.3.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.resourceinspection/resourceinspection-annotation/1.0.1/8c21f8ff5d96d5d52c948707f7e4d6ca6773feef/resourceinspection-annotation-1.0.1.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/46fa759ddbd1c00f2bf6982445a173f9/transformed/jetified-lifecycle-process-2.4.1.aar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.concurrent/concurrent-futures/1.0.0/c1e77e3ee6f4643b77496a1ddf7a2eef1aefdaa1/concurrent-futures-1.0.0.jar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.collection/collection/1.1.0/1f27220b47669781457de0d600849a5de0e89909/collection-1.1.0.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/634cff80cf9ce35086cf7742dffd01e1/transformed/jetified-samsung-services-accessory-sdk-2.5.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1ecb6b8e82ea4547fa5bc77f718bd456/transformed/jetified-startup-runtime-1.1.1.aar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b9c59d48e0f9ff0d47510f3fae71fd37/transformed/jetified-concurrent-futures-1.0.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a9376c6c55ce694a1487f633bacfddfe/transformed/jetified-lifecycle-process-2.4.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b9c59d48e0f9ff0d47510f3fae71fd37/transformed/jetified-concurrent-futures-1.0.0.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a22442e57c1f6e93519dc7b6355eaba1/transformed/jetified-tracing-1.0.0.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/64ec5b4b9a15799b59dd3042c4f3bc46/transformed/jetified-startup-runtime-1.1.1-runtime.jar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common/2.5.1/1fdb7349701e9cf2f0a69fc10642b6fef6bb3e12/lifecycle-common-2.5.1.jar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.1.0/b3152fc64428c9354344bd89848ecddc09b6f07e/core-common-2.1.0.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/914713b18b57a21c5131c4009096e96d/transformed/jetified-resourceinspection-annotation-1.0.1.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.6.1/97fd74ccf54a863d221956ffcd21835e168e2aaa/kotlinx-coroutines-core-jvm-1.6.1.jar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-jvm/1.6.0/a7257339a052df0f91433cf9651231bbb802b502/annotation-jvm-1.6.0.jar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.6.1/4e61fcdcc508cbaa37c4a284a50205d7c7767e37/kotlinx-coroutines-android-1.6.1.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/914713b18b57a21c5131c4009096e96d/transformed/jetified-resourceinspection-annotation-1.0.1.jar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/1.8.0/ed04f49e186a116753ad70d34f0ac2925d1d8020/kotlin-stdlib-jdk8-1.8.0.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cafcdd4f53a7254d349696134bc19a50/transformed/jetified-annotation-jvm-1.6.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/1.8.0/3c91271347f678c239607abb676d4032a7898427/kotlin-stdlib-jdk7-1.8.0.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cafcdd4f53a7254d349696134bc19a50/transformed/jetified-annotation-jvm-1.6.0.jar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.0.20/7388d355f7cceb002cd387ccb7ab3850e4e0a07f/kotlin-stdlib-2.0.20.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/5dea5fa4c230d9ef768102faffb93490/transformed/jetified-kotlin-stdlib-jdk8-1.8.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b2031549171cba3f28d5770fd50dd1b2/transformed/jetified-tracing-1.0.0-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/5dea5fa4c230d9ef768102faffb93490/transformed/jetified-kotlin-stdlib-jdk8-1.8.0.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/96b6d6e950efd97dc91e7cb9d09a87d8/transformed/jetified-kotlinx-coroutines-android-1.6.1.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/74efd70ac3390027f168bc43b74edcf9/transformed/jetified-kotlin-stdlib-jdk7-1.8.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/96b6d6e950efd97dc91e7cb9d09a87d8/transformed/jetified-kotlinx-coroutines-android-1.6.1.jar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/13.0/919f0dfe192fb4e063e7dacadee7f8bb9a2672a9/annotations-13.0.jar because:
+  Build cache is disabled
+Caching disabled for AarToClassTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.constraintlayout/constraintlayout/1.1.3/2d92d69c428d9d36fd09f5669ec4e60a1e8859a/constraintlayout-1.1.3.aar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/74efd70ac3390027f168bc43b74edcf9/transformed/jetified-kotlin-stdlib-jdk7-1.8.0.jar because:
+  Build cache is disabled
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/1.0/c949a840a6acbc5268d088e47b04177bf90b3cad/listenablefuture-1.0.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/33c23f6491812b45dbff758fa464e875/transformed/jetified-annotations-13.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e7801fe6559d6e03b62d5eb3763f03a3/transformed/constraintlayout-1.1.3-runtime.jar because:
+  Build cache is disabled
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/33c23f6491812b45dbff758fa464e875/transformed/jetified-annotations-13.0.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3cf5ce5dddf5265cf6d1ae10c538b831/transformed/jetified-listenablefuture-1.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3cf5ce5dddf5265cf6d1ae10c538b831/transformed/jetified-listenablefuture-1.0.jar because:
+  Build cache is disabled
+Downloading https://dl.google.com/dl/android/maven2/androidx/constraintlayout/constraintlayout-solver/1.1.3/constraintlayout-solver-1.1.3.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download15796910650318343256bin
+Caching disabled for JetifyTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.constraintlayout/constraintlayout-solver/1.1.3/54abe9ffb22cc9019b0b6fcc10f185cc4e67b34e/constraintlayout-solver-1.1.3.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.constraintlayout/constraintlayout-solver/1.1.3/54abe9ffb22cc9019b0b6fcc10f185cc4e67b34e/constraintlayout-solver-1.1.3.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/androidx.constraintlayout/constraintlayout-solver/1.1.3/54abe9ffb22cc9019b0b6fcc10f185cc4e67b34e/constraintlayout-solver-1.1.3.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/d0caf4202adb38495c29891d461a2f03/transformed/jetified-kotlinx-coroutines-core-jvm-1.6.1.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/d0caf4202adb38495c29891d461a2f03/transformed/jetified-kotlinx-coroutines-core-jvm-1.6.1.jar because:
+  Build cache is disabled
+Caching disabled for IdentityTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/dd13027e210e6b30b8f4bd2127a0cb92/transformed/jetified-kotlin-stdlib-2.0.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for EnumerateClassesTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/dd13027e210e6b30b8f4bd2127a0cb92/transformed/jetified-kotlin-stdlib-2.0.20.jar because:
+  Build cache is disabled
+Caching disabled for task ':app:checkDebugDuplicateClasses' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:checkDebugDuplicateClasses' is not up-to-date because:
+  Task has failed previously.
+:app:processDebugResources (Thread[#286,included builds,5,main]) started.
+
+> Task :app:processDebugResources
+Downloading https://dl.google.com/dl/android/maven2/com/android/tools/build/aapt2/8.2.0-10154469/aapt2-8.2.0-10154469.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download3509972080995967645bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/tools/build/aapt2/8.2.0-10154469/aapt2-8.2.0-10154469-linux.jar to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download10933639879458809547bin
+Caching disabled for Aapt2Extractor: /data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/com.android.tools.build/aapt2/8.2.0-10154469/5b075efacc43be82d5d2a9ddf6430cac25c3f2ec/aapt2-8.2.0-10154469-linux.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/13eecb652b8e2a1ee3e76f49c3c5f860/transformed/jetified-samsung-services-accessory-sdk-2.5.1 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2233be39b78d8c383401db32bb12d909/transformed/jetified-appcompat-resources-1.6.1 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0fdf1111233f6c1e091f3a36700bd16e/transformed/jetified-activity-1.6.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1 because:
+  Build cache is disabled
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2233be39b78d8c383401db32bb12d909/transformed/jetified-appcompat-resources-1.6.1/res/drawable/abc_vector_test.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b1dbec9cff40f4d9437758f593080650-39016734-c400-4e2d-878f-1789d3406801/transformed/androidx.appcompat.resources/drawable_abc_vector_test.xml.flat
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9200ac10b79651b8fb13f7bf2141eace/transformed/drawerlayout-1.0.0 because:
+  Build cache is disabled
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/res/anim/fragment_fast_out_extra_slow_in.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/703e282e58e7b223898427a72b2b20cb-1b21019c-923e-4b67-a607-3117981ae147/transformed/androidx.fragment/anim_fragment_fast_out_extra_slow_in.xml.flat
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #0: starting
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/res/anim-v21/fragment_fast_out_extra_slow_in.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/703e282e58e7b223898427a72b2b20cb-1b21019c-923e-4b67-a607-3117981ae147/transformed/androidx.fragment/anim-v21_fragment_fast_out_extra_slow_in.xml.flat
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1/res/layout-v26/abc_screen_toolbar.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3154d29ae46b254f1d6f98c0b2a75992-ab8364a5-f92c-4d56-b613-4b45c63bf9b6/transformed/androidx.appcompat/layout-v26_abc_screen_toolbar.xml.flat
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/res/animator/fragment_close_enter.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/703e282e58e7b223898427a72b2b20cb-1b21019c-923e-4b67-a607-3117981ae147/transformed/androidx.fragment/animator_fragment_close_enter.xml.flat
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/res/animator/fragment_close_exit.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/703e282e58e7b223898427a72b2b20cb-1b21019c-923e-4b67-a607-3117981ae147/transformed/androidx.fragment/animator_fragment_close_exit.xml.flat
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/res/animator/fragment_fade_enter.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/703e282e58e7b223898427a72b2b20cb-1b21019c-923e-4b67-a607-3117981ae147/transformed/androidx.fragment/animator_fragment_fade_enter.xml.flat
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/res/layout/notification_media_action.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/97b27e7d33cac8b4d03aefd287dbaf8c-f3831bf9-ddd9-43f2-9c02-b823179b68dc/transformed/androidx.media/layout_notification_media_action.xml.flat
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0db3018e9cb3d55ca7d3a765f6489676/transformed/jetified-emoji2-views-helper-1.2.0 because:
+  Build cache is disabled
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/res/layout/notification_media_cancel_action.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/97b27e7d33cac8b4d03aefd287dbaf8c-f3831bf9-ddd9-43f2-9c02-b823179b68dc/transformed/androidx.media/layout_notification_media_cancel_action.xml.flat
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/res/layout/notification_template_big_media.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/97b27e7d33cac8b4d03aefd287dbaf8c-f3831bf9-ddd9-43f2-9c02-b823179b68dc/transformed/androidx.media/layout_notification_template_big_media.xml.flat
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #1: starting
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/res/layout/notification_template_big_media_custom.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/97b27e7d33cac8b4d03aefd287dbaf8c-f3831bf9-ddd9-43f2-9c02-b823179b68dc/transformed/androidx.media/layout_notification_template_big_media_custom.xml.flat
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/14dbca080097289eb4d8025b1e4af1c5/transformed/vectordrawable-animated-1.1.0 because:
+  Build cache is disabled
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/res/layout/notification_template_big_media_narrow.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/97b27e7d33cac8b4d03aefd287dbaf8c-f3831bf9-ddd9-43f2-9c02-b823179b68dc/transformed/androidx.media/layout_notification_template_big_media_narrow.xml.flat
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/res/layout/notification_template_big_media_narrow_custom.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/97b27e7d33cac8b4d03aefd287dbaf8c-f3831bf9-ddd9-43f2-9c02-b823179b68dc/transformed/androidx.media/layout_notification_template_big_media_narrow_custom.xml.flat
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/res/animator/fragment_fade_exit.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/703e282e58e7b223898427a72b2b20cb-1b21019c-923e-4b67-a607-3117981ae147/transformed/androidx.fragment/animator_fragment_fade_exit.xml.flat
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/328bc91d1210cc1c12c64f1a917b64ba/transformed/jetified-emoji2-1.2.0 because:
+  Build cache is disabled
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/res/layout/notification_template_lines_media.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/97b27e7d33cac8b4d03aefd287dbaf8c-f3831bf9-ddd9-43f2-9c02-b823179b68dc/transformed/androidx.media/layout_notification_template_lines_media.xml.flat
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/res/layout/notification_template_media.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/97b27e7d33cac8b4d03aefd287dbaf8c-f3831bf9-ddd9-43f2-9c02-b823179b68dc/transformed/androidx.media/layout_notification_template_media.xml.flat
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/res/layout/notification_template_media_custom.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/97b27e7d33cac8b4d03aefd287dbaf8c-f3831bf9-ddd9-43f2-9c02-b823179b68dc/transformed/androidx.media/layout_notification_template_media_custom.xml.flat
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1a9804eda8f729caa95c9f10a0a18823/transformed/vectordrawable-1.1.0 because:
+  Build cache is disabled
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/res/animator/fragment_open_enter.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/703e282e58e7b223898427a72b2b20cb-1b21019c-923e-4b67-a607-3117981ae147/transformed/androidx.fragment/animator_fragment_open_enter.xml.flat
+Compiling xml file /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/res/animator/fragment_open_exit.xml to /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/703e282e58e7b223898427a72b2b20cb-1b21019c-923e-4b67-a607-3117981ae147/transformed/androidx.fragment/animator_fragment_open_exit.xml.flat
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/63663138832597b51de12ffa5fc56e3d/transformed/customview-1.0.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/275c1e5c9e5df9155331a344ff0a4896/transformed/viewpager-1.0.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/52bd9e1ef701b0016d35339b1717c0b0/transformed/loader-1.0.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0 because:
+  Build cache is disabled
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #2: starting
+
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #2: Unexpected error output: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/831bc721d146d54942645317020a7695/transformed/aapt2-8.2.0-10154469-linux/aapt2: 2: Syntax error: Unterminated quoted string
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #1: Unexpected error output: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/831bc721d146d54942645317020a7695/transformed/aapt2-8.2.0-10154469-linux/aapt2: 2: Syntax error: Unterminated quoted string
+AAPT2 aapt2-8.2.0-10154469-linux Daemon #0: Unexpected error output: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/831bc721d146d54942645317020a7695/transformed/aapt2-8.2.0-10154469-linux/aapt2: 2: Syntax error: Unterminated quoted string
+
+> Task :app:processDebugResources FAILED
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e0b9f14c5ba3fdd5b73a69c7a024678b/transformed/lifecycle-viewmodel-2.5.1 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a2a7059b0b91f871423dd49260f9ddd4/transformed/jetified-savedstate-1.2.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6aefe384aa2b5d75a021cdbf6a5e166/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/75ebcffa69eb99be7cf91b5825234ced/transformed/jetified-core-ktx-1.12.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4bb99711de46d9663da3f463957a0997/transformed/jetified-annotation-experimental-1.3.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/484f580b1dfd2cddc011fed3c4ceab89/transformed/cursoradapter-1.0.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/09161310198be5efb179b3861de427f4/transformed/jetified-lifecycle-process-2.4.1 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/69e2faa71fce6a53e19e2bf417321c0c/transformed/lifecycle-runtime-2.5.1 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/ad70adc5f2bcceccfdca8a2fe5f35c8c/transformed/interpolator-1.0.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/40a07ba4a65cd463559e69414748079b/transformed/jetified-startup-runtime-1.1.1 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/12002297107e53ddfdef9a7eeb284bf6/transformed/jetified-tracing-1.0.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/71d617f75039587059ffd2a73e1121f5/transformed/lifecycle-livedata-2.0.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/28860080d402a0b12e10bf0c528fd4ec/transformed/core-runtime-2.1.0 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f41d3c31a491ea33587edb1a06f575cb/transformed/lifecycle-livedata-core-2.5.1 because:
+  Build cache is disabled
+Caching disabled for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/8b04cccbaa328ee2325f2a5e5c95dce1/transformed/constraintlayout-1.1.3 because:
+  Build cache is disabled
+
+[Incubating] Problems report is available at: file:///data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:processDebugResources'.
+> Could not resolve all files for configuration ':app:debugRuntimeClasspath'.
+   > Failed to transform samsung-services-accessory-sdk-2.5.1.aar (com.github.oceanbrasil:samsung-services-accessory-sdk:2.5.1) to match attributes {artifactType=android-compiled-dependencies-resources, org.gradle.category=library, org.gradle.libraryelements=jar, org.gradle.status=release, org.gradle.usage=java-runtime}.
+      > Execution failed for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/13eecb652b8e2a1ee3e76f49c3c5f860/transformed/jetified-samsung-services-accessory-sdk-2.5.1.
+         > AAPT2 aapt2-8.2.0-10154469-linux Daemon #0: Daemon startup failed
+           This should not happen under normal circumstances, please file an issue if it does.
+   > Failed to transform appcompat-1.6.1.aar (androidx.appcompat:appcompat:1.6.1) to match attributes {artifactType=android-compiled-dependencies-resources, org.gradle.category=library, org.gradle.dependency.bundling=external, org.gradle.libraryelements=aar, org.gradle.status=release, org.gradle.usage=java-runtime}.
+      > Execution failed for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1.
+         > AAPT2 aapt2-8.2.0-10154469-linux Daemon #1: Daemon startup failed
+           This should not happen under normal circumstances, please file an issue if it does.
+   > Failed to transform core-1.12.0.aar (androidx.core:core:1.12.0) to match attributes {artifactType=android-compiled-dependencies-resources, org.gradle.category=library, org.gradle.dependency.bundling=external, org.gradle.libraryelements=aar, org.gradle.status=release, org.gradle.usage=java-runtime}.
+      > Execution failed for AarResourcesCompilerTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0.
+         > AAPT2 aapt2-8.2.0-10154469-linux Daemon #2: Daemon startup failed
+           This should not happen under normal circumstances, please file an issue if it does.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 18s
+18 actionable tasks: 7 executed, 11 up-to-date

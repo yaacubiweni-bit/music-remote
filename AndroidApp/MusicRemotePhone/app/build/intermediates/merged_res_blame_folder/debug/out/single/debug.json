@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.musicremote.app-merged_res-21:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.musicremote.app-main-23:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.musicremote.app-merged_res-21:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.musicremote.app-main-23:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.musicremote.app-merged_res-21:/xml_accessoryservices.xml.flat",
+        "source": "com.example.musicremote.app-main-23:/xml/accessoryservices.xml"
+    }
+]

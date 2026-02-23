@@ -1,0 +1,219 @@
+Initialized native services in: /data/data/com.termux/files/home/.gradle/native
+Initialized jansi services in: /data/data/com.termux/files/home/.gradle/native
+The client will now receive all logging from the daemon (pid: 17212). The daemon log file: /data/data/com.termux/files/home/.gradle/daemon/9.3.1/daemon-17212.out.log
+Starting 2nd build in daemon [uptime: 35 mins 7.739 secs, performance: 96%, GC rate: 0.00/s, heap usage: 2% of 512 MiB, non-heap usage: 27% of 384 MiB]
+Using 6 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Watching the file system is configured to be enabled if available
+File system watching is inactive
+Starting Build
+Settings evaluated using settings file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/settings.gradle'.
+Projects loaded. Root project using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build.gradle'.
+Included projects: [root project 'MusicRemotePhone', project ':app']
+
+> Configure project :
+Evaluating root project 'MusicRemotePhone' using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build.gradle'.
+
+> Configure project :app
+Evaluating project ':app' using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/build.gradle'.
+Resolved plugin [id: 'com.android.application']
+Resolved plugin [id: 'org.jetbrains.kotlin.android']
+Using default execution profile
+Using Kotlin Gradle Plugin gradle85 variant
+All projects evaluated.
+Task name matched 'assembleDebug'
+Selected primary task 'assembleDebug' from project :
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:checkDebugAarMetadata', task ':app:generateDebugResValues', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':app:mergeDebugAssets', task ':app:compressDebugAssets', task ':app:desugarDebugFileDependencies', task ':app:dexBuilderDebug', task ':app:mergeDebugGlobalSynthetics', task ':app:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:mergeExtDexDebug', task ':app:mergeLibDexDebug', task ':app:mergeProjectDexDebug', task ':app:mergeDebugJniLibFolders', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug']
+Tasks that were excluded: []
+Resolve mutations for :app:preBuild (Thread[#97,Execution worker,5,main]) started.
+:app:preBuild (Thread[#97,Execution worker,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[#97,Execution worker,5,main]) started.
+:app:preDebugBuild (Thread[#96,included builds,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[#96,included builds,5,main]) started.
+:app:mergeDebugNativeDebugMetadata (Thread[#96,included builds,5,main]) started.
+
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[#96,included builds,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[#96,included builds,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':app:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[#96,included builds,5,main]) started.
+:app:checkDebugAarMetadata (Thread[#96,included builds,5,main]) started.
+
+> Task :app:checkDebugAarMetadata
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.0.20/kotlin-stdlib-2.0.20.pom]
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/com/github/oceanbrasil/samsung-services-accessory-sdk/2.5.1/samsung-services-accessory-sdk-2.5.1.pom]
+Downloading https://dl.google.com/dl/android/maven2/androidx/media/media/1.6.0/media-1.6.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download3700283972960329846bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat/1.6.1/appcompat-1.6.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download4405621385596291586bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.12.0/core-ktx-1.12.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download10749723804085958260bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.0.20/kotlin-stdlib-2.0.20.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download810918716567083173bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.0.20/kotlin-stdlib-2.0.20.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download13085338058741582780bin
+Resource missing. [HTTP GET: https://repo.maven.apache.org/maven2/com/github/oceanbrasil/samsung-services-accessory-sdk/2.5.1/samsung-services-accessory-sdk-2.5.1.pom]
+Downloading https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.12.0/core-ktx-1.12.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download3806760666010062350bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/media/media/1.6.0/media-1.6.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download8516819827419734437bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat/1.6.1/appcompat-1.6.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download11402252765100276753bin
+Downloading https://jitpack.io/com/github/oceanbrasil/samsung-services-accessory-sdk/2.5.1/samsung-services-accessory-sdk-2.5.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download15155530262166369167bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/core/core/1.12.0/core-1.12.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download7122321690761452105bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.1.0/annotation-1.1.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download2132744301512896703bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/core/core/1.12.0/core-1.12.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download8384821899014663671bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.2.0/annotation-1.2.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download10610929811484588229bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.2.0/annotation-1.2.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download3492075711716586964bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/collection/collection/1.1.0/collection-1.1.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download1960952974288996164bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.3.0/annotation-1.3.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download9449071281325791891bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.3.0/annotation-1.3.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download13491494894906592097bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/drawerlayout/drawerlayout/1.0.0/drawerlayout-1.0.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download11767581445434077759bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/cursoradapter/cursoradapter/1.0.0/cursoradapter-1.0.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download5660975398079239859bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat-resources/1.6.1/appcompat-resources-1.6.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download18118709334461325572bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.2.0/emoji2-1.2.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download7358210981551649436bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2-views-helper/1.2.0/emoji2-views-helper-1.2.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download4389952836887478126bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.6.0/activity-1.6.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download12582719162640935073bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.6.0/activity-1.6.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download11270500309480134103bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat-resources/1.6.1/appcompat-resources-1.6.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download6446033100335756146bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime/2.5.1/lifecycle-runtime-2.5.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download5318026754744650749bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.3.6/fragment-1.3.6.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download7862787191214896014bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2-views-helper/1.2.0/emoji2-views-helper-1.2.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download7142599393418000234bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.2.0/emoji2-1.2.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download8101706383570953407bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/resourceinspection/resourceinspection-annotation/1.0.1/resourceinspection-annotation-1.0.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download11509272811699629890bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel/2.5.1/lifecycle-viewmodel-2.5.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download17358686168731022886bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate/1.2.0/savedstate-1.2.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download4848187094210438550bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.3.6/fragment-1.3.6.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download5708430872453784399bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime/2.5.1/lifecycle-runtime-2.5.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download7215381712444402195bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel/2.5.1/lifecycle-viewmodel-2.5.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download17153619054060628316bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/resourceinspection/resourceinspection-annotation/1.0.1/resourceinspection-annotation-1.0.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download12783071900213224411bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate/1.2.0/savedstate-1.2.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download15942905500030690373bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/appcompat-v7/25.3.1/appcompat-v7-25.3.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download16166742533460908064bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/constraint/constraint-layout/1.0.2/constraint-layout-1.0.2.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download17608808875154538300bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.6.0/annotation-1.6.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download12820366503530088227bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.6.0/annotation-1.6.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download6153903362155079043bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.0.0/concurrent-futures-1.0.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download17605023828761941834bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.3.0/annotation-experimental-1.3.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download12943259510668643860bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download8414247871754833675bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download14695169638810578963bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.3.0/annotation-experimental-1.3.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download11585982827341696191bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.0.0/tracing-1.0.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download15589710319359071977bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate/2.5.1/lifecycle-viewmodel-savedstate-2.5.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download14536115266415888965bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.0.0/tracing-1.0.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download3434137801650618478bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate/2.5.1/lifecycle-viewmodel-savedstate-2.5.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download14424606352126136811bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable-animated/1.1.0/vectordrawable-animated-1.1.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download10070723035037969416bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable/1.1.0/vectordrawable-1.1.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download15011067109783093775bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/customview/customview/1.0.0/customview-1.0.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download15374015576980600053bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.0.0/startup-runtime-1.0.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download593967484220535752bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.4.1/lifecycle-process-2.4.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download3775953198674469208bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.0.0/startup-runtime-1.0.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download3193120218394305430bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.4.1/lifecycle-process-2.4.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download1449382268120463236bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/loader/loader/1.0.0/loader-1.0.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download11949853294361235669bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/viewpager/viewpager/1.0.0/viewpager-1.0.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download3150825852512379426bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.3.1/lifecycle-livedata-core-2.3.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download12555648382790760079bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.3.1/lifecycle-livedata-core-2.3.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download17080310261968180871bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common/2.5.1/lifecycle-common-2.5.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download17765905097587629501bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.1.0/core-common-2.1.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download16902124574430084137bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.1.0/core-runtime-2.1.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download4600037048582937370bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common/2.5.1/lifecycle-common-2.5.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download3160650588142293768bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/support-vector-drawable/25.3.1/support-vector-drawable-25.3.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download1530491700445618504bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/animated-vector-drawable/25.3.1/animated-vector-drawable-25.3.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download16764240855409663338bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/support-annotations/25.3.1/support-annotations-25.3.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download12480484327420188460bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/support-v4/25.3.1/support-v4-25.3.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download12038429491136710754bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/constraint/constraint-layout-solver/1.0.2/constraint-layout-solver-1.0.2.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download12075705593521297535bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.6.0/annotation-jvm-1.6.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download15902357648362175637bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.6.0/annotation-jvm-1.6.0.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download5996753084095979196bin
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0.pom]
+Downloading https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download10080529315375263118bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.5.1/lifecycle-livedata-core-2.5.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download15996748293920206308bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.5.1/lifecycle-livedata-core-2.5.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download11250464300706276718bin
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.6.1/kotlinx-coroutines-android-1.6.1.pom]
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.6.1/kotlinx-coroutines-android-1.6.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download7847454101971918309bin
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-bom/1.6.1/kotlinx-coroutines-bom-1.6.1.pom]
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-bom/1.6.1/kotlinx-coroutines-bom-1.6.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download8472182016503729822bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.6.1/kotlinx-coroutines-android-1.6.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download17680670412005777093bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download1843948165648525383bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download14046205029771369637bin
+Downloading https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata/2.0.0/lifecycle-livedata-2.0.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download11392041666587360169bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/support-core-utils/25.3.1/support-core-utils-25.3.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download370024305819645241bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/support-fragment/25.3.1/support-fragment-25.3.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download13233226396826747318bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/support-media-compat/25.3.1/support-media-compat-25.3.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download4998400246539448440bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/support-core-ui/25.3.1/support-core-ui-25.3.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download996269413563507067bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/support/support-compat/25.3.1/support-compat-25.3.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download16338959981359176809bin
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.6.1/kotlinx-coroutines-core-1.6.1.pom]
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.6.1/kotlinx-coroutines-core-1.6.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download12562008825430034236bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.6.1/kotlinx-coroutines-core-1.6.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download2654028964067691041bin
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.0/kotlin-stdlib-jdk8-1.8.0.pom]
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.0/kotlin-stdlib-jdk8-1.8.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download3517514712817571162bin
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.6.1/kotlinx-coroutines-core-jvm-1.6.1.pom]
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.6.1/kotlinx-coroutines-core-jvm-1.6.1.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download266393965594569540bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.6.1/kotlinx-coroutines-core-jvm-1.6.1.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download7260366720012896184bin
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.0/kotlin-stdlib-jdk7-1.8.0.pom]
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.0/kotlin-stdlib-jdk7-1.8.0.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download13009556186012063257bin
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/org/jetbrains/kotlin/kotlin-stdlib-common/2.0.20/kotlin-stdlib-common-2.0.20.pom]
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-common/2.0.20/kotlin-stdlib-common-2.0.20.pom to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download17981945088383417370bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-common/2.0.20/kotlin-stdlib-common-2.0.20.module to /data/data/com.termux/files/home/.gradle/.tmp/gradle_download6837226824409619707bin
+
+> Task :app:checkDebugAarMetadata FAILED
+
+[Incubating] Problems report is available at: file:///data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:checkDebugAarMetadata'.
+> Configuration `:app:debugRuntimeClasspath` contains AndroidX dependencies, but the `android.useAndroidX` property is not enabled, which may cause runtime issues.
+  Set `android.useAndroidX=true` in the `gradle.properties` file and retry.
+  The following AndroidX dependencies are detected:
+  :app:debugRuntimeClasspath -> androidx.core:core-ktx:1.12.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.appcompat:appcompat-resources:1.6.1 -> androidx.annotation:annotation:1.6.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.appcompat:appcompat-resources:1.6.1 -> androidx.annotation:annotation:1.6.0 -> androidx.annotation:annotation-jvm:1.6.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.appcompat:appcompat-resources:1.6.1 -> androidx.core:core:1.12.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.fragment:fragment:1.3.6 -> androidx.annotation:annotation-experimental:1.3.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.appcompat:appcompat-resources:1.6.1 -> androidx.collection:collection:1.1.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.appcompat:appcompat-resources:1.6.1 -> androidx.core:core:1.12.0 -> androidx.concurrent:concurrent-futures:1.0.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.appcompat:appcompat-resources:1.6.1 -> androidx.vectordrawable:vectordrawable-animated:1.1.0 -> androidx.interpolator:interpolator:1.0.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.lifecycle:lifecycle-runtime:2.5.1
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.savedstate:savedstate:1.2.0 -> androidx.arch.core:core-common:2.1.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.lifecycle:lifecycle-runtime:2.5.1 -> androidx.arch.core:core-runtime:2.1.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.savedstate:savedstate:1.2.0 -> androidx.lifecycle:lifecycle-common:2.5.1
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.appcompat:appcompat-resources:1.6.1 -> androidx.core:core:1.12.0 -> androidx.versionedparcelable:versionedparcelable:1.1.1
+  :app:debugRuntimeClasspath -> androidx.media:media:1.6.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.activity:activity:1.6.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.lifecycle:lifecycle-viewmodel:2.5.1
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.fragment:fragment:1.3.6 -> androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.fragment:fragment:1.3.6 -> androidx.lifecycle:lifecycle-livedata-core:2.5.1
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.savedstate:savedstate:1.2.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.activity:activity:1.6.0 -> androidx.tracing:tracing:1.0.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.appcompat:appcompat-resources:1.6.1
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.appcompat:appcompat-resources:1.6.1 -> androidx.vectordrawable:vectordrawable:1.1.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.appcompat:appcompat-resources:1.6.1 -> androidx.vectordrawable:vectordrawable-animated:1.1.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.cursoradapter:cursoradapter:1.0.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.drawerlayout:drawerlayout:1.0.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.drawerlayout:drawerlayout:1.0.0 -> androidx.customview:customview:1.0.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.emoji2:emoji2:1.2.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.emoji2:emoji2:1.2.0 -> androidx.lifecycle:lifecycle-process:2.4.1
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.emoji2:emoji2:1.2.0 -> androidx.startup:startup-runtime:1.1.1
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.emoji2:emoji2-views-helper:1.2.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.fragment:fragment:1.3.6
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.fragment:fragment:1.3.6 -> androidx.viewpager:viewpager:1.0.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.fragment:fragment:1.3.6 -> androidx.loader:loader:1.0.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.fragment:fragment:1.3.6 -> androidx.loader:loader:1.0.0 -> androidx.lifecycle:lifecycle-livedata:2.0.0
+  :app:debugRuntimeClasspath -> androidx.appcompat:appcompat:1.6.1 -> androidx.resourceinspection:resourceinspection-annotation:1.0.1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 1m 4s
+1 actionable task: 1 executed

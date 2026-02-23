@@ -1,0 +1,215 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:2:1-30:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/16a2eda59aa32279c1fb1abc80282334/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media:media:1.6.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.6.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/bcfb66b15f069ecc81b79e5601983459/transformed/activity-1.6.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9200ac10b79651b8fb13f7bf2141eace/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0c2c8f28564e5cd4a2f3c0b6dd263a62/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/14dbca080097289eb4d8025b1e4af1c5/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1a9804eda8f729caa95c9f10a0a18823/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/275c1e5c9e5df9155331a344ff0a4896/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/63663138832597b51de12ffa5fc56e3d/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/52bd9e1ef701b0016d35339b1717c0b0/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e0b9f14c5ba3fdd5b73a69c7a024678b/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1c6fe7128383d5f1f7535a76481f0a68/transformed/lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-ktx:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2b9ca377c3bff256f785f7dc35b64c4a/transformed/core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/810dff8b0cc9b154743f1f8cc00ec558/transformed/savedstate-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0cd690f98761394a3e748afb77abb68f/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/484f580b1dfd2cddc011fed3c4ceab89/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:17:1-37:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/69e2faa71fce6a53e19e2bf417321c0c/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/ad70adc5f2bcceccfdca8a2fe5f35c8c/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b7a59b593e453572cb713e282bb5371/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0ab3463b5788699e1d4fe7108a804ca2/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/71d617f75039587059ffd2a73e1121f5/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f41d3c31a491ea33587edb1a06f575cb/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/28860080d402a0b12e10bf0c528fd4ec/transformed/core-runtime-2.1.0/AndroidManifest.xml:17:1-24:12
+	package
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:3:5-38
+		INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:5:5-77
+	android:name
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:5:22-74
+uses-permission#com.samsung.android.providers.context.permission.WRITE_USE_APP_FEATURE_SURVEY
+ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:6:5-117
+	android:name
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:6:22-114
+uses-permission#com.samsung.accessory.permission.ACCESSORY_FRAMEWORK
+ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:7:5-92
+	android:name
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:7:22-89
+application
+ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:9:5-29:19
+INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:9:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b7a59b593e453572cb713e282bb5371/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b7a59b593e453572cb713e282bb5371/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:14:9-35
+	android:label
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:12:9-41
+	android:roundIcon
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:13:9-54
+	android:icon
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:11:9-43
+	android:allowBackup
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:10:9-35
+	android:theme
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:15:9-54
+receiver#com.samsung.android.sdk.accessory.RegisterUponInstallReceiver
+ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:17:9-23:20
+	android:exported
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:19:13-36
+	android:name
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:18:13-89
+intent-filter#action:name:com.samsung.accessory.action.REGISTER_AGENT
+ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:20:13-22:29
+action#com.samsung.accessory.action.REGISTER_AGENT
+ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:21:17-86
+	android:name
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:21:25-83
+service#com.example.musicremote.MusicControlService
+ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:25:9-27:39
+	android:exported
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:27:13-36
+	android:name
+		ADDED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml:26:13-48
+uses-sdk
+INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml
+INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/16a2eda59aa32279c1fb1abc80282334/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/16a2eda59aa32279c1fb1abc80282334/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/4a0d98095927b627f32924ca1962c62e/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.6.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media:media:1.6.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/b59c9b9fcfae1d051bcceee1ee5ecfd2/transformed/media-1.6.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/cfa1674929688a3be3334922fa969c14/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.6.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/bcfb66b15f069ecc81b79e5601983459/transformed/activity-1.6.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.6.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/bcfb66b15f069ecc81b79e5601983459/transformed/activity-1.6.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9200ac10b79651b8fb13f7bf2141eace/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9200ac10b79651b8fb13f7bf2141eace/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0c2c8f28564e5cd4a2f3c0b6dd263a62/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0c2c8f28564e5cd4a2f3c0b6dd263a62/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/14dbca080097289eb4d8025b1e4af1c5/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/14dbca080097289eb4d8025b1e4af1c5/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1a9804eda8f729caa95c9f10a0a18823/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1a9804eda8f729caa95c9f10a0a18823/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/275c1e5c9e5df9155331a344ff0a4896/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/275c1e5c9e5df9155331a344ff0a4896/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/63663138832597b51de12ffa5fc56e3d/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/63663138832597b51de12ffa5fc56e3d/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/52bd9e1ef701b0016d35339b1717c0b0/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/52bd9e1ef701b0016d35339b1717c0b0/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e0b9f14c5ba3fdd5b73a69c7a024678b/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/e0b9f14c5ba3fdd5b73a69c7a024678b/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1c6fe7128383d5f1f7535a76481f0a68/transformed/lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/1c6fe7128383d5f1f7535a76481f0a68/transformed/lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-ktx:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2b9ca377c3bff256f785f7dc35b64c4a/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/2b9ca377c3bff256f785f7dc35b64c4a/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/810dff8b0cc9b154743f1f8cc00ec558/transformed/savedstate-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/810dff8b0cc9b154743f1f8cc00ec558/transformed/savedstate-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0cd690f98761394a3e748afb77abb68f/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0cd690f98761394a3e748afb77abb68f/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a5c9a9a909a2db973cec7d7f141f91ef/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/484f580b1dfd2cddc011fed3c4ceab89/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/484f580b1dfd2cddc011fed3c4ceab89/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/69e2faa71fce6a53e19e2bf417321c0c/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/69e2faa71fce6a53e19e2bf417321c0c/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/ad70adc5f2bcceccfdca8a2fe5f35c8c/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/ad70adc5f2bcceccfdca8a2fe5f35c8c/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b7a59b593e453572cb713e282bb5371/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b7a59b593e453572cb713e282bb5371/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0ab3463b5788699e1d4fe7108a804ca2/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/0ab3463b5788699e1d4fe7108a804ca2/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/71d617f75039587059ffd2a73e1121f5/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/71d617f75039587059ffd2a73e1121f5/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f41d3c31a491ea33587edb1a06f575cb/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/f41d3c31a491ea33587edb1a06f575cb/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/28860080d402a0b12e10bf0c528fd4ec/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/28860080d402a0b12e10bf0c528fd4ec/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b7a59b593e453572cb713e282bb5371/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9b7a59b593e453572cb713e282bb5371/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/9891130946ddf6858a529e12e4cba3d6/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.example.musicremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.musicremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/3604090638cadaae8ca429cac32dad1b/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/a6de56e33fd3ba474d7a0c8f009345af/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78

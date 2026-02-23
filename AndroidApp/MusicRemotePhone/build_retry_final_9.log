@@ -1,0 +1,49 @@
+Initialized native services in: /data/data/com.termux/files/home/.gradle/native
+Initialized jansi services in: /data/data/com.termux/files/home/.gradle/native
+The client will now receive all logging from the daemon (pid: 13531). The daemon log file: /data/data/com.termux/files/home/.gradle/daemon/9.3.1/daemon-13531.out.log
+Starting 3rd build in daemon [uptime: 10 mins 51.609 secs, performance: 97%, GC rate: 0.00/s, heap usage: 2% of 512 MiB, non-heap usage: 35% of 384 MiB]
+Using 6 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Watching the file system is configured to be enabled if available
+File system watching is inactive
+Starting Build
+Settings evaluated using settings file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/settings.gradle'.
+Projects loaded. Root project using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build.gradle'.
+Included projects: [root project 'MusicRemotePhone', project ':app']
+
+> Configure project :
+Evaluating root project 'MusicRemotePhone' using build file '/data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build.gradle'.
+Caching disabled for MergeInstrumentationAnalysisTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/987f735de44e4239b5a14c0af4e8e80c/transformed/.gradle-instrumented-classpath.marker because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/987f735de44e4239b5a14c0af4e8e80c/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/987f735de44e4239b5a14c0af4e8e80c/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+
+[Incubating] Problems report is available at: file:///data/data/com.termux/files/home/music-remote/AndroidApp/MusicRemotePhone/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+A problem occurred configuring root project 'MusicRemotePhone'.
+> Could not resolve all artifacts for configuration 'classpath'.
+   > Failed to transform gradle-8.2.0.jar (com.android.tools.build:gradle:8.2.0) to match attributes {artifactType=jar, org.gradle.category=library, org.gradle.dependency.bundling=external, org.gradle.internal.instrumented=instrumented-and-upgraded, org.gradle.jvm.environment=standard-jvm, org.gradle.jvm.version=11, org.gradle.libraryelements=jar, org.gradle.status=release, org.gradle.usage=java-runtime, org.jetbrains.kotlin.platform.type=jvm}.
+      > Execution failed for MergeInstrumentationAnalysisTransform: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/987f735de44e4239b5a14c0af4e8e80c/transformed/analysis/instrumentation-dependencies.bin.
+         > com.google.common.util.concurrent.UncheckedExecutionException: java.lang.IllegalStateException: Could not deserialize analysis from a file: /data/data/com.termux/files/home/.gradle/caches/9.3.1/transforms/987f735de44e4239b5a14c0af4e8e80c/transformed/analysis/instrumentation-hierarchy.bin
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 1s

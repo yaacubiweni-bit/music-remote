@@ -1,0 +1,15 @@
+# Android
+.gradle/
+build/
+*.apk
+*.wgt
+local.properties
+.idea/
+*.iml
+
+# Node/JS
+node_modules/
+.DS_Store
+
+# Logs
+*.log

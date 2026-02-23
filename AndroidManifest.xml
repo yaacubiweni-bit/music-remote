@@ -1,0 +1,54 @@
+`AndroidManifest.xml` (relevant additions within
+  `<manifest>` and `<application>` tags)
+
+
+
+
+
+
+    1 <uses-permission
+      android:name="android.permission.BLUETOOTH" />
+    2 <uses-permission
+      android:name="android.permission.BLUETOOTH_ADMIN"
+    3 <!-- For newer Android versions, also need these -
+    4 <uses-permission
+      android:name="android.permission.BLUETOOTH_CONNECT
+      />
+    5 <uses-permission
+      android:name="android.permission.BLUETOOTH_SCAN" /
+    6 <uses-permission
+      android:name="android.permission.FOREGROUND_SERVIC
+      />
+    7 <uses-permission
+      android:name="android.permission.ACCESS_FINE_LOCAT
+      N" /> <!-- Required for Bluetooth scans on some
+      devices -->
+    8
+    9 <!-- Required for SAP communication with Samsung
+      Accessory SDK -->
+   10 <!-- You might need to add specific package
+      visibility queries for Android API 30+ -->
+   11 <queries>
+   12     <package
+      android:name="com.samsung.accessory.protocol" />
+   13     <package android:name="com.samsung.accessory"
+   14 </queries>
+   15
+   16 <application
+   17     ...>
+   18     <service android:name=".MusicControlService"
+   19         android:enabled="true"
+   20         android:exported="false"/> <!-- Exported
+      false if only internal communication -->
+   21
+   22     <!-- If you want a launcher activity -->
+   23     <activity android:name=".MainActivity"
+   24         android:exported="true">
+   25         <intent-filter>
+   26             <action
+      android:name="android.intent.action.MAIN" />
+   27             <category
+      android:name="android.intent.category.LAUNCHER" />
+   28         </intent-filter>
+   29     </activity>
+   30 </application>
